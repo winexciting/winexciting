@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { C, GRAD, IMG, SmartImage, SectionTitle, LogoSeal } from "../ui.jsx";
+import { C, GRAD, IMG, SmartImage, SectionTitle, LogoSeal, ContactForm } from "../ui.jsx";
 import { REGIONI } from "../data/regioni.js";
 
 export default function Home() {
@@ -193,13 +193,15 @@ export default function Home() {
           </div>
         </div>
       </section>
-{/* ===== CONTATTO ===== */}
-<section style={{ padding: "clamp(60px, 8vw, 100px) clamp(20px, 5vw, 64px)", background: C.cremaScuro }}>
-  <div style={{ maxWidth: 640, margin: "0 auto" }}>
-    <SectionTitle eyebrow="Scrivici" title="Hai una domanda o una proposta?" />
-    <ContactForm />
-  </div>
-</section>
+
+      {/* ===== CONTATTO ===== */}
+      <section style={{ padding: "clamp(60px, 8vw, 100px) clamp(20px, 5vw, 64px)", background: C.crema }}>
+        <div style={{ maxWidth: 640, margin: "0 auto" }}>
+          <SectionTitle eyebrow="Scrivici" title="Hai una domanda o una proposta?" />
+          <ContactForm />
+        </div>
+      </section>
+
       {/* ===== IL PROGETTO ===== */}
       <section
         id="il-progetto"
@@ -215,9 +217,10 @@ export default function Home() {
           </div>
           <SectionTitle eyebrow="Il progetto" title="Diffondere la passione, un calice alla volta" light />
           <p style={{ fontSize: 17, lineHeight: 1.75, fontWeight: 300, opacity: 0.9, margin: "0 0 32px" }}>
-            Winexciting nasce dalla passione per il vino e per le persone che lo fanno. Niente
-            tecnicismi da sommelier, niente punteggi: solo territori, storie e bottiglie che vale la
-            pena conoscere. Si parte dall'Italia, si guarda al mondo.
+            Winexciting nasce dal piacere semplice di stappare una bottiglia e condividerla con chi
+            ami. Qui trovi territori raccontati con verità, tour selezionati per vivere le cantine
+            da dentro e un punto di partenza affidabile per il tuo prossimo viaggio enogastronomico:
+            si parte dall'Italia, con lo sguardo rivolto al mondo.
           </p>
           <a href="https://instagram.com/winexciting" target="_blank" rel="noreferrer" className="btn-ghost">
             Seguici su Instagram
