@@ -195,7 +195,7 @@ export default function Home() {
       </section>
 
       {/* ===== CONTATTO ===== */}
-      <section style={{ padding: "clamp(60px, 8vw, 100px) clamp(20px, 5vw, 64px)", background: C.crema }}>
+      <section id="contatti" style={{ padding: "clamp(60px, 8vw, 100px) clamp(20px, 5vw, 64px)", background: C.crema }}>
         <div style={{ maxWidth: 640, margin: "0 auto" }}>
           <SectionTitle eyebrow="Scrivici" title="Hai una domanda o una proposta?" />
           <ContactForm />
