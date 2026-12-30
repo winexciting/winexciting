@@ -22,6 +22,7 @@ export const IMG = {
   langhe: "/images/langhe.jpg",
   valpolicella: "/images/valpolicella.jpg",
   bolgheri: "/images/bolgheri.jpg",
+  salento: "/images/salento.jpg",
 };
 
 /* Immagine con fallback elegante se il file non esiste ancora */
