@@ -204,11 +204,51 @@ export const REGIONI = [
       { nome: "Barone di Villagrande", comune: "Milo (CT)", visite: "La più antica dell'Etna, visite e wine resort", sito: "villagrande.it" },
     ],
   },
+     {
+    slug: "salento",
+    nome: "Salento",
+    zona: "Puglia",
+    paese: "italia",
+    img: "salento",
+    coord: [40.4, 17.85],
+    vitigni: ["Primitivo", "Negroamaro", "Susumaniello", "Malvasia Nera"],
+    denominazioni: [
+      "Primitivo di Manduria DOC",
+      "Primitivo di Manduria Dolce Naturale DOCG",
+      "Salice Salentino DOC",
+      "Brindisi DOC",
+      "Salento IGT",
+    ],
+    intro: [
+      "Il tacco d'Italia è una terra rossa punteggiata di ulivi secolari e viti ad alberello, tra lo Ionio e l'Adriatico. Il Salento è il regno del Primitivo, che attorno a Manduria dà rossi pieni e generosi, fino alla versione dolce naturale DOCG, e del Negroamaro, che a Salice Salentino diventa vino morbido e vellutato, con un fondo leggermente amarognolo.",
+      "È anche un territorio di storie da visitare: una cooperativa del 1932 con un museo dedicato alla civiltà del Primitivo, palazzi seicenteschi che custodiscono cantine storiche, masserie restaurate e vitigni riscoperti come il Susumaniello, che a Brindisi ha trovato i suoi interpreti.",
+    ],
+    tour: {
+      titolo: "Salento: Primitivo e Negroamaro",
+      durata: "2 giorni",
+      descrizione:
+        "Dal Primitivo di Manduria al Negroamaro di Salice Salentino, fino al Susumaniello di Brindisi: due giorni tra museo del vino, palazzi storici e cantine di famiglia.",
+      tappe: [
+        "Giorno 1 — Manduria: Museo della Civiltà del Vino Primitivo e degustazione in cantina, poi passeggiata nel centro storico",
+        "Giorno 1 — Cena in masseria con Primitivo in abbinamento ai piatti della tradizione salentina",
+        "Giorno 2 — Salice Salentino: la cantina in un palazzo del Seicento e il Five Roses, il primo rosato imbottigliato in Italia",
+        "Giorno 2 — Guagnano: visita e degustazione di Negroamaro e Primitivo in una cantina di famiglia",
+        "Giorno 2 — Brindisi: Susumaniello da Tenute Rubino e calice di congedo vicino al porto",
+      ],
+    },
+    cantine: [
+      { nome: "Produttori di Manduria", comune: "Manduria (TA)", visite: "Cooperativa del 1932 con il Museo della Civiltà del Vino Primitivo, visite e degustazioni", sito: "museodelprimitivo.it" },
+      { nome: "Leone de Castris", comune: "Salice Salentino (LE)", visite: "Cantine storiche in un palazzo del Seicento, visite su prenotazione", sito: "leonedecastris.com" },
+      { nome: "Cantele", comune: "Guagnano (LE)", visite: "Cantina di famiglia, visite e degustazioni su prenotazione", sito: "cantele.it" },
+      { nome: "Tenute Rubino", comune: "Brindisi (BR)", visite: "Visita in cantina con degustazione, focus sul Susumaniello", sito: "tenuterubino.com" },
+      { nome: "Masseria Li Veli", comune: "Cellino San Marco (BR)", visite: "Masseria ottocentesca restaurata, progetto sui vitigni autoctoni", sito: "liveli.it" },
+    ],
+  },
 ];
 
 /* Paesi per l'indice mondiale: quelli senza "attivo" appaiono come "in arrivo" */
 export const PAESI = [
-  { slug: "italia", nome: "Italia", attivo: true, descr: "6 regioni online — si cresce" },
+  { slug: "italia", nome: "Italia", attivo: true, descr: "7 regioni online — si cresce" },
   { slug: "francia", nome: "Francia", attivo: false, descr: "Borgogna, Bordeaux, Champagne, Rodano, Loira, Alsazia" },
   { slug: "spagna", nome: "Spagna", attivo: false, descr: "Rioja, Ribera del Duero, Priorat, Jerez" },
   { slug: "usa", nome: "Stati Uniti", attivo: false, descr: "Napa Valley, Sonoma, Willamette Valley" },
