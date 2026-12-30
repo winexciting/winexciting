@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useEffect } from "react";
 import { BrowserRouter, Routes, Route, Link, NavLink, useLocation, Navigate } from "react-router-dom";
 import { C, GRAD, LogoSeal, GlobalStyle } from "./ui.jsx";
 import Home from "./pages/Home.jsx";
@@ -74,110 +74,31 @@ function Header() {
 }
 
 function Footer() {
-  const [email, setEmail] = useState("");
-  const [inviato, setInviato] = useState(false);
-  const [invio, setInvio] = useState(false);
-  const [errore, setErrore] = useState(false);
-
-  const iscrivi = async () => {
-    if (!email.includes("@") || invio) return;
-    setInvio(true);
-    setErrore(false);
-    try {
-      const res = await fetch("https://formspree.io/f/xjgnbnbe", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({ email }),
-      });
-      if (res.ok) setInviato(true);
-      else setErrore(true);
-    } catch {
-      setErrore(true);
-    }
-    setInvio(false);
-  };
-
   return (
-    <footer id="contatti" style={{ padding: "clamp(60px, 8vw, 90px) clamp(20px, 5vw, 64px) 40px", background: C.crema }}>
-      <div style={{ maxWidth: 620, margin: "0 auto", textAlign: "center" }}>
-        <h2
-          style={{
-            fontFamily: "'Fraunces', serif",
-            fontWeight: 500,
-            fontSize: "clamp(26px, 3.5vw, 36px)",
-            color: C.carbone,
-            margin: "0 0 14px",
-          }}
-        >
-          Resta in contatto
-        </h2>
-        <p style={{ fontSize: 15, fontWeight: 300, lineHeight: 1.6, margin: "0 0 28px", color: C.ink }}>
-          Una newsletter senza spam: nuovi tour, video e regioni da scoprire, direttamente nella tua casella.
-        </p>
-        {inviato ? (
-          <div
-            style={{
-              padding: "16px 24px",
-              background: GRAD,
-              color: C.carbone,
-              fontSize: 14,
-              fontWeight: 600,
-              display: "inline-block",
-              borderRadius: 4,
-            }}
-          >
-            Iscrizione registrata. Benvenuto a bordo!
-          </div>
-        ) : (
-          <div style={{ display: "flex", gap: 10, maxWidth: 470, margin: "0 auto", flexWrap: "wrap", justifyContent: "center" }}>
-            <input
-              type="email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              placeholder="la-tua-email@esempio.it"
-              aria-label="Indirizzo email per la newsletter"
-              style={{
-                flex: "1 1 240px",
-                padding: "14px 18px",
-                border: `1px solid ${C.carbone}`,
-                background: "#fff",
-                fontSize: 15,
-                fontFamily: "'Work Sans', sans-serif",
-                outline: "none",
-                borderRadius: 4,
-              }}
-            />
-            <button className="btn-lime" onClick={iscrivi} disabled={invio} style={{ opacity: invio ? 0.6 : 1 }}>
-              {invio ? "Invio…" : "Iscriviti"}
-            </button>
-          </div>
-        )}
-        {errore && (
-          <p style={{ fontSize: 13, color: C.bordeaux, fontWeight: 600, marginTop: 14 }}>
-            Non siamo riusciti a registrare l'iscrizione. Riprova tra qualche istante.
-          </p>
-        )}
-        <div
-          style={{
-            marginTop: 64,
-            paddingTop: 24,
-            borderTop: "1px solid #DEDDD4",
-            fontSize: 12,
-            letterSpacing: "0.08em",
-            color: C.grigio,
-            display: "flex",
-            justifyContent: "space-between",
-            flexWrap: "wrap",
-            gap: 12,
-          }}
-        >
-          <span>© {new Date().getFullYear()} Winexciting · Endless Passion · winexciting.com</span>
-          <span>
-            <a href="https://instagram.com/winexciting" style={{ color: C.verde, fontWeight: 600 }}>Instagram</a>
-            {"  ·  "}
-            <a href="https://youtube.com/@winexciting" style={{ color: C.verde, fontWeight: 600 }}>YouTube</a>
-          </span>
-        </div>
+    <footer
+      style={{
+        padding: "40px clamp(20px, 5vw, 64px)",
+        background: C.crema,
+        borderTop: "1px solid #DEDDD4",
+      }}
+    >
+      <div
+        style={{
+          maxWidth: 1100,
+          margin: "0 auto",
+          fontSize: 12,
+          letterSpacing: "0.08em",
+          color: C.grigio,
+          display: "flex",
+          justifyContent: "space-between",
+          flexWrap: "wrap",
+          gap: 12,
+        }}
+      >
+        <span>© {new Date().getFullYear()} Winexciting · Endless Passion · winexciting.com</span>
+        <a href="https://instagram.com/winexciting" style={{ color: C.verde, fontWeight: 600 }}>
+          Instagram
+        </a>
       </div>
     </footer>
   );
