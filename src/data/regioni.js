@@ -107,6 +107,40 @@ export const REGIONI = [
     ],
   },
   {
+    slug: "prosecco",
+    nome: "Prosecco",
+    zona: "Veneto",
+    paese: "italia",
+    img: "prosecco",
+    coord: [45.9, 12.04],
+    vitigni: ["Glera", "Verdiso", "Bianchetta Trevigiana", "Perera"],
+    denominazioni: ["Conegliano Valdobbiadene Prosecco Superiore DOCG", "Rive", "Cartizze"],
+    intro: [
+      "Le colline UNESCO: tra Conegliano e Valdobbiadene i vigneti si arrampicano su pendii ripidissimi e il Prosecco Superiore diventa un paesaggio da percorrere.",
+      "Qui nasce il Conegliano Valdobbiadene Prosecco Superiore DOCG (DOC dal 1969, DOCG dal 2009), da uve Glera coltivate su pendii ripidi: le Rive, dalle vigne più scoscese, e il Cartizze, il grand cru del territorio, appena 108 ettari tra Santo Stefano e Saccol. Dal 2019 le colline sono Patrimonio UNESCO. La Strada del Prosecco, istituita nel 1966 e prima strada del vino riconosciuta in Italia, collega Conegliano, dove nel 1876 è nata la prima Scuola Enologica italiana, a Valdobbiadene, passando per Refrontolo, Follina e Cison di Valmarino.",
+    ],
+    tour: {
+      titolo: "Prosecco: la Strada del Prosecco",
+      durata: "2 giorni",
+      descrizione:
+        "Da Conegliano a Valdobbiadene lungo la prima strada del vino d'Italia: borghi, un mulino del Seicento, un'abbazia cistercense e le cantine dove nasce il Prosecco Superiore.",
+      tappe: [
+        "Giorno 1 — Conegliano: il centro storico e la partenza della Strada del Prosecco",
+        "Giorno 1 — Refrontolo: il Molinetto della Croda, mulino del Seicento nella roccia, e un pranzo con prodotti locali",
+        "Giorno 1 — Follina e Cison di Valmarino: l'abbazia cistercense e il borgo di Castel Brando",
+        "Giorno 2 — Valdobbiadene: visita e degustazione in una cantina storica e i vigneti del Cartizze",
+        "Giorno 2 — Parco della Filandetta: l'ex filanda con cantina, vigneto biologico e sala degustazione (su prenotazione)",
+      ],
+    },
+    cantine: [
+      { nome: "Nino Franco", comune: "Valdobbiadene (TV)", visite: "Una delle cantine più antiche di Valdobbiadene (1919), visite su prenotazione", sito: "ninofranco.it" },
+      { nome: "Bisol", comune: "Santo Stefano di Valdobbiadene (TV)", visite: "Cantina storica nella zona del Cartizze, visite e degustazioni su prenotazione", sito: "bisol.it" },
+      { nome: "Bortolomiol", comune: "Valdobbiadene (TV)", visite: "Parco della Filandetta: ex filanda con cantina e vigneto biologico, su prenotazione", sito: "bortolomiol.com" },
+      { nome: "Ruggeri", comune: "Valdobbiadene (TV)", visite: "Cantina del 1950 con un piccolo vigneto di Cartizze, visite e degustazioni", sito: "ruggeri.it" },
+      { nome: "Adami", comune: "Colbertaldo di Vidor (TV)", visite: "Prosecco da singolo vigneto (Vigneto Giardino), visite su prenotazione", sito: "adamiprosecco.it" },
+    ],
+  },
+  {
     slug: "chianti-classico",
     nome: "Chianti Classico",
     zona: "Toscana",
@@ -284,7 +318,7 @@ export const REGIONI = [
 
 /* Paesi per l'indice mondiale: quelli senza "attivo" appaiono come "in arrivo" */
 export const PAESI = [
-  { slug: "italia", nome: "Italia", attivo: true, descr: "8 regioni online — si cresce" },
+  { slug: "italia", nome: "Italia", attivo: true, descr: "9 regioni online — si cresce" },
   { slug: "francia", nome: "Francia", attivo: false, descr: "Borgogna, Bordeaux, Champagne, Rodano, Loira, Alsazia" },
   { slug: "spagna", nome: "Spagna", attivo: false, descr: "Rioja, Ribera del Duero, Priorat, Jerez" },
   { slug: "usa", nome: "Stati Uniti", attivo: false, descr: "Napa Valley, Sonoma, Willamette Valley" },
