@@ -1,18 +1,19 @@
 import React from "react";
 import { Link, useParams, Navigate } from "react-router-dom";
 import { C, GRAD, SmartImage, SectionTitle, PageHero } from "../ui.jsx";
-import { REGIONI, PAESI } from "../data/regioni.js";
+import { useI18n } from "../i18n.js";
 
 /* ============================================================
    /regioni — Indice mondiale dei paesi
    ============================================================ */
 export function RegioniIndex() {
+  const { t, p: R, paesi: PAESI } = useI18n();
   return (
     <>
       <PageHero
-        eyebrow="Regioni del vino"
-        title="Il mondo, un vigneto alla volta"
-        sub="Ogni paese ha le sue colline, i suoi vitigni e le sue storie. Si parte dall'Italia: le altre destinazioni arrivano presto."
+        eyebrow={t("idx_eyebrow")}
+        title={t("idx_title")}
+        sub={t("idx_sub")}
       />
       <section style={{ padding: "clamp(50px, 7vw, 90px) clamp(20px, 5vw, 64px)" }}>
         <div style={{ maxWidth: 1100, margin: "0 auto" }}>
@@ -27,7 +28,7 @@ export function RegioniIndex() {
               p.attivo ? (
                 <Link
                   key={p.slug}
-                  to={`/regioni/${p.slug}`}
+                  to={`${R.regions}/${p.slug === "italia" ? R.italy.split("/").pop() : p.slug}`}
                   className="tour-card"
                   style={{ padding: 28 }}
                 >
@@ -41,7 +42,7 @@ export function RegioniIndex() {
                       marginBottom: 10,
                     }}
                   >
-                    Online
+                    {t("online")}
                   </div>
                   <h3
                     style={{
@@ -69,7 +70,7 @@ export function RegioniIndex() {
                       marginTop: "auto",
                     }}
                   >
-                    Esplora →
+                    {t("explore")}
                   </span>
                 </Link>
               ) : (
@@ -94,7 +95,7 @@ export function RegioniIndex() {
                       marginBottom: 10,
                     }}
                   >
-                    In arrivo
+                    {t("soon")}
                   </div>
                   <h3
                     style={{
@@ -124,12 +125,13 @@ export function RegioniIndex() {
    /regioni/italia — Le regioni italiane
    ============================================================ */
 export function PaeseItalia() {
+  const { t, p, regioni: REGIONI } = useI18n();
   return (
     <>
       <PageHero
-        eyebrow="Italia"
-        title="L'Italia, una regione alla volta"
-        sub="Sei territori online, ognuno con i suoi vitigni, le sue denominazioni, un tour consigliato e le cantine da visitare."
+        eyebrow={t("it_eyebrow")}
+        title={t("it_title")}
+        sub={t("it_sub")}
         img="langhe"
       />
       <section style={{ padding: "clamp(50px, 7vw, 90px) clamp(20px, 5vw, 64px)" }}>
@@ -142,7 +144,7 @@ export function PaeseItalia() {
             }}
           >
             {REGIONI.map((r) => (
-              <Link key={r.slug} to={`/regioni/italia/${r.slug}`} className="region-card" style={{ height: 360 }}>
+              <Link key={r.slug} to={`${p.italy}/${r.slug}`} className="region-card" style={{ height: 360 }}>
                 <div style={{ position: "absolute", inset: 0 }} className="region-img">
                   <SmartImage img={r.img} alt={r.nome} />
                 </div>
@@ -169,11 +171,11 @@ export function PaeseItalia() {
                   >
                     {r.zona}
                   </div>
-                  <div style={{ fontSize: 13, fontWeight: 500, marginBottom: 6, opacity: 0.95 }}>
+                  <div style={{ fontSize: 13, fontWeight: 500, lineHeight: 1.4, minHeight: 36, marginBottom: 6, opacity: 0.95 }}>
                     {r.vitigni.slice(0, 3).join(" · ")}
                   </div>
                   <div style={{ fontSize: 12, fontWeight: 300, opacity: 0.8 }}>
-                    {r.cantine.length} cantine · {r.tour.durata}
+                    {r.cantine.length} {t("wineries")} · {r.tour.durata}
                   </div>
                 </div>
               </Link>
@@ -189,13 +191,14 @@ export function PaeseItalia() {
    /regioni/italia/:slug — Dettaglio regione
    ============================================================ */
 export function RegioneDetail() {
+  const { t, p, regioni: REGIONI } = useI18n();
   const { slug } = useParams();
   const r = REGIONI.find((x) => x.slug === slug);
-  if (!r) return <Navigate to="/regioni/italia" replace />;
+  if (!r) return <Navigate to={p.italy} replace />;
 
   return (
     <>
-      <PageHero eyebrow={`Italia · ${r.zona}`} title={r.nome} sub={r.intro[0]} img={r.img} />
+      <PageHero eyebrow={`${t("it_eyebrow")} · ${r.zona}`} title={r.nome} sub={r.intro[0]} img={r.img} />
 
       {/* Vitigni e denominazioni */}
       <section style={{ padding: "clamp(50px, 7vw, 80px) clamp(20px, 5vw, 64px)" }}>
@@ -216,7 +219,7 @@ export function RegioneDetail() {
                 marginBottom: 14,
               }}
             >
-              Vitigni principali
+              {t("grapes")}
             </div>
             <div>
               {r.vitigni.map((v) => (
@@ -235,7 +238,7 @@ export function RegioneDetail() {
                 marginBottom: 14,
               }}
             >
-              Denominazioni
+              {t("appellations")}
             </div>
             <div>
               {r.denominazioni.map((d) => (
@@ -249,7 +252,7 @@ export function RegioneDetail() {
       {/* Tour consigliato */}
       <section style={{ background: C.carbone, padding: "clamp(50px, 7vw, 90px) clamp(20px, 5vw, 64px)" }}>
         <div style={{ maxWidth: 900, margin: "0 auto" }}>
-          <SectionTitle eyebrow={`Tour consigliato · ${r.tour.durata}`} title={r.tour.titolo} light />
+          <SectionTitle eyebrow={`${t("tour_rec")} · ${r.tour.durata}`} title={r.tour.titolo} light />
           <p style={{ fontSize: 16, lineHeight: 1.7, fontWeight: 300, color: C.crema, opacity: 0.9, margin: "0 0 32px" }}>
             {r.tour.descrizione}
           </p>
@@ -289,7 +292,7 @@ export function RegioneDetail() {
       {/* Cantine */}
       <section style={{ padding: "clamp(50px, 7vw, 90px) clamp(20px, 5vw, 64px)", background: C.cremaScuro }}>
         <div style={{ maxWidth: 900, margin: "0 auto" }}>
-          <SectionTitle eyebrow="Da visitare" title={`Le cantine — ${r.nome}`} />
+          <SectionTitle eyebrow={t("to_visit")} title={`${t("wineries_of")} — ${r.nome}`} />
           <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
             {r.cantine.map((c) => (
               <div key={c.nome} className="cantina-row">
@@ -315,13 +318,13 @@ export function RegioneDetail() {
                     whiteSpace: "nowrap",
                   }}
                 >
-                  Sito web →
+                  {t("website")}
                 </a>
               </div>
             ))}
           </div>
           <div style={{ marginTop: 40, textAlign: "center" }}>
-            <Link to="/regioni/italia" className="btn-ghost dark">← Tutte le regioni d'Italia</Link>
+            <Link to={p.italy} className="btn-ghost dark">{t("back_italy")}</Link>
           </div>
         </div>
       </section>
@@ -333,12 +336,13 @@ export function RegioneDetail() {
    /tour — Indice dei tour
    ============================================================ */
 export function TourIndex() {
+  const { t, p, regioni: REGIONI } = useI18n();
   return (
     <>
       <PageHero
-        eyebrow="Tour enogastronomici"
-        title="Esperienze tra le vigne"
-        sub="Itinerari di uno, due o tre giorni nelle regioni del vino: cantine, borghi, tavole e panorami. Ogni tour è legato alla sua regione."
+        eyebrow={t("tour_eyebrow")}
+        title={t("tour_title")}
+        sub={t("tour_sub")}
         img="chianti"
       />
       <section style={{ padding: "clamp(50px, 7vw, 90px) clamp(20px, 5vw, 64px)" }}>
@@ -351,7 +355,7 @@ export function TourIndex() {
             }}
           >
             {REGIONI.map((r) => (
-              <Link key={r.slug} to={`/regioni/italia/${r.slug}`} style={{ display: "block" }}>
+              <Link key={r.slug} to={`${p.italy}/${r.slug}`} style={{ display: "block" }}>
                 <article className="tour-card">
                   <div style={{ height: 200, overflow: "hidden" }}>
                     <div className="tour-img" style={{ width: "100%", height: "100%" }}>
@@ -397,7 +401,7 @@ export function TourIndex() {
                         marginTop: "auto",
                       }}
                     >
-                      Vai alla regione →
+                      {t("go_region")}
                     </span>
                   </div>
                 </article>

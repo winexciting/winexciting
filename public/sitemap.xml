@@ -1,14 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://winexciting.com/</loc><lastmod>2026-12-30</lastmod><priority>1.0</priority></url>
-  <url><loc>https://winexciting.com/regioni</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://winexciting.com/regioni/italia</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://winexciting.com/regioni/italia/langhe</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://winexciting.com/regioni/italia/franciacorta</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://winexciting.com/regioni/italia/valpolicella</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://winexciting.com/regioni/italia/chianti-classico</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://winexciting.com/regioni/italia/bolgheri</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://winexciting.com/regioni/italia/etna</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://winexciting.com/tour</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://winexciting.com/regioni/italia/salento</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://winexciting.com/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/en</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/regioni</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/en/regions</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/regioni/italia</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/en/regions/italy</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/regioni/italia/langhe</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/langhe"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/langhe"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/langhe"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/en/regions/italy/langhe</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/langhe"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/langhe"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/langhe"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/regioni/italia/franciacorta</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/franciacorta"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/franciacorta"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/franciacorta"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/en/regions/italy/franciacorta</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/franciacorta"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/franciacorta"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/franciacorta"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/regioni/italia/valpolicella</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/valpolicella"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/valpolicella"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/valpolicella"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/en/regions/italy/valpolicella</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/valpolicella"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/valpolicella"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/valpolicella"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/regioni/italia/chianti-classico</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/chianti-classico"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/chianti-classico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/chianti-classico"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/en/regions/italy/chianti-classico</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/chianti-classico"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/chianti-classico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/chianti-classico"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/regioni/italia/bolgheri</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/bolgheri"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/bolgheri"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/bolgheri"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/en/regions/italy/bolgheri</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/bolgheri"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/bolgheri"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/bolgheri"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/regioni/italia/etna</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/etna"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/etna"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/etna"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/en/regions/italy/etna</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/etna"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/etna"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/etna"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/regioni/italia/salento</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/salento"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/salento"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/salento"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/en/regions/italy/salento</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/salento"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/salento"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/salento"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/tour</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/tour"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/tours"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/tour"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/en/tours</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/tour"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/tours"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/tour"/>
+  </url>
 </urlset>

@@ -1,0 +1,211 @@
+/* ============================================================
+   WINEXCITING — Traduzioni inglesi delle regioni
+   Chiave = slug della regione in regioni.js.
+   Campi: zona, denominazioni (opzionale), intro[2], tour{...},
+   visite[5] = descrizioni delle 5 cantine, nello stesso ordine.
+   Se una regione non è qui, il sito mostra l'italiano.
+   Nota: la card in home mostra intro[0] fino ai due punti (:).
+   ============================================================ */
+
+export const REGIONI_EN = {
+  langhe: {
+    zona: "Piedmont",
+    intro: [
+      "UNESCO-listed hills, autumn fog and the white truffle of Alba: the Langhe are the noble heart of Italian wine. Here Nebbiolo gives life to Barolo and Barbaresco, reds able to age for decades, made from a constellation of small crus that locals call 'sorì'.",
+      "It is a land of farmers turned legends, where every village — La Morra, Serralunga, Castiglione Falletto, Neive — tells a different shade of the same grape. Best enjoyed slowly, between a cellar carved into the tufa and a merenda sinoira, the Piedmontese evening snack, at sunset.",
+    ],
+    tour: {
+      titolo: "Langhe: Barolo and hazelnuts",
+      durata: "2 days",
+      descrizione:
+        "Between La Morra and Serralunga d'Alba: three historic wineries, a vertical tasting of Barolo and a merenda sinoira overlooking the UNESCO-listed vineyards.",
+      tappe: [
+        "Day 1 — La Morra: viewpoint, lunch at an osteria and a tasting visit at a historic Barolo winery",
+        "Day 1 — Barolo: the village, the castle and the WiMu wine museum",
+        "Day 2 — Serralunga d'Alba and Castiglione Falletto: two crus compared, guided vertical tasting",
+        "Day 2 — Alba: a stroll through the old town and a farewell merenda sinoira",
+      ],
+    },
+    visite: [
+      "Visits and tastings by reservation",
+      "Tour of the historic village and tastings",
+      "Visits by reservation, contemporary architecture among the vines",
+      "Tastings by appointment",
+      "Historic winery in the centre of Alba, by reservation",
+    ],
+  },
+
+  franciacorta: {
+    zona: "Lombardy",
+    intro: [
+      "Less than an hour from Milan, between Lake Iseo and the moraine hills, Franciacorta is the home of Italian metodo classico: second fermentation in the bottle, long ageing on the lees and a style that holds its own against Champagne.",
+      "The area is compact and perfect to explore by bike: elegant maisons, vineyards kept like gardens and the lake always on the horizon. Ideal for a sparkling weekend, even for those starting from scratch.",
+    ],
+    tour: {
+      titolo: "Franciacorta by bike",
+      durata: "1 day",
+      descrizione:
+        "A gentle ride between Erbusco and Lake Iseo, with stops at two maisons to understand the Italian metodo classico, glass in hand.",
+      tappe: [
+        "Morning — Erbusco: visit and tasting at a major maison, focusing on metodo classico",
+        "Lunch — Trattoria among the vineyards with a Franciacorta pairing",
+        "Afternoon — Ride towards the Torbiere del Sebino nature reserve and a stop at an organic winery",
+        "Sunset — Aperitivo on Lake Iseo",
+      ],
+    },
+    visite: [
+      "A path through art and winery, by reservation",
+      "Visits and tastings by reservation",
+      "The historic cellars of Palazzo Lana, by reservation",
+      "Organic pioneer in Franciacorta, guided visits",
+      "Tastings in a former brick kiln, by reservation",
+    ],
+  },
+
+  valpolicella: {
+    zona: "Veneto",
+    intro: [
+      "Behind Verona, among marogne (dry-stone walls) and cherry trees, Valpolicella is the land of appassimento: grapes rest for months in fruttai (drying lofts) before becoming Amarone, one of Italy's most celebrated and powerful reds.",
+      "The three valleys — Fumane, Marano and Negrar — hold Venetian villas, Romanesque parish churches and wineries ranging from artisanal garages to large maisons. And Verona, with its Arena, is a quarter of an hour away.",
+    ],
+    tour: {
+      titolo: "Valpolicella: the Amarone route",
+      durata: "2 days",
+      descrizione:
+        "From the fruttai where the grapes rest to the historic wineries of Fumane and Negrar: a journey into appassimento, with Verona as the grand finale.",
+      tappe: [
+        "Day 1 — Fumane and Marano: visit to a fruttaio (drying loft) and a vertical tasting of Amarone",
+        "Day 1 — Dinner at an agriturismo among the vineyards with Ripasso and Veronese dishes",
+        "Day 2 — Negrar and San Giorgio di Valpolicella: Romanesque parish church and an artisanal winery",
+        "Day 2 — Verona: a walk through the old town and a farewell glass at a wine bar",
+      ],
+    },
+    visite: [
+      "Visits to Villa della Torre and tastings",
+      "Wine experience and visits by reservation",
+      "Visits to the historic family winery",
+      "Historic villa and 19th-century cellars, by reservation",
+      "Historic family of Valpolicella Classica, visits by reservation",
+    ],
+  },
+
+  "chianti-classico": {
+    zona: "Tuscany",
+    intro: [
+      "Between Florence and Siena, Chianti Classico is the very image of Tuscany: rolling hills, cypresses, stone villages and the Gallo Nero (the Black Rooster) that has marked the wines of this territory since the 14th century.",
+      "Here Sangiovese finds its most elegant expression, among medieval castles turned into wineries and parish churches hidden in the woods. Greve, Panzano, Radda, Gaiole and Castellina are the stops of a timeless itinerary.",
+    ],
+    tour: {
+      titolo: "Chianti Classico: the Gallo Nero route",
+      durata: "2 days",
+      descrizione:
+        "From Greve to Castellina among parish churches, castles and wineries that are symbols of Sangiovese, with a vertical tasting and dinner at a farm.",
+      tappe: [
+        "Day 1 — Greve in Chianti: the square, the market and a historic winery",
+        "Day 1 — Panzano: tasting at sunset over the 'conca d'oro'",
+        "Day 2 — Radda and Gaiole: castle-winery and a vertical of Gran Selezione",
+        "Day 2 — Castellina: an Etruscan walk and dinner at a farm",
+      ],
+    },
+    visite: [
+      "Castle, gardens and tastings",
+      "Signature winery, visits by reservation",
+      "Wine and contemporary art among the vineyards",
+      "Organic in the 'conca d'oro', by appointment",
+      "Thousand-year-old abbey, visits and cooking classes",
+    ],
+  },
+
+  bolgheri: {
+    zona: "Tuscany",
+    intro: [
+      "A five-kilometre avenue of cypresses, the sea a step away and vineyards that rewrote the history of Italian wine: Bolgheri is the home of the Super Tuscans, born in the 1970s from the idea of planting Bordeaux varieties on the Tuscan coast.",
+      "Sassicaia, Ornellaia, Masseto: names that put Italy on the maps of collectors worldwide. But Bolgheri is also a tiny, romantic village, perfect for a weekend of wine and Maremma.",
+    ],
+    tour: {
+      titolo: "Bolgheri: Super Tuscans and the sea",
+      durata: "2 days",
+      descrizione:
+        "The avenue of cypresses, the wineries that made Super Tuscan history and the Etruscan Coast: Bordeaux elegance with a Tuscan twist.",
+      tappe: [
+        "Day 1 — The cypress avenue and the village of Bolgheri",
+        "Day 1 — Visit and tasting at a landmark Super Tuscan winery",
+        "Day 2 — Castagneto Carducci and a new-generation winery",
+        "Day 2 — Sunset on the Etruscan Coast with Vermentino",
+      ],
+    },
+    visite: [
+      "Home of Sassicaia, visits by reservation",
+      "Visits and tastings by appointment",
+      "Estate on the Bolgheri plain, by reservation",
+      "Cult family winery, by appointment",
+      "Historic hill between woods and sea, by reservation",
+    ],
+  },
+
+  etna: {
+    zona: "Sicily",
+    intro: [
+      "Vineyards up to a thousand metres above sea level, lava-stone terraces and centuries-old bush vines that survived phylloxera: on Etna, heroic viticulture is practised on Europe's tallest active volcano.",
+      "The Nerello grapes give reds of almost Burgundian elegance, Carricante vertical, saline whites. The contrade — Passopisciaro, Solicchiata, Milo — are the 'crus' of one of the most exciting areas in world wine, among lava flows and Baroque towns.",
+    ],
+    tour: {
+      titolo: "Etna: wines of fire",
+      durata: "3 days",
+      descrizione:
+        "Europe's highest vineyards, centuries-old bush vines on lava-stone terraces and the Nerello grapes that are conquering the world.",
+      tappe: [
+        "Day 1 — North slope: the contrade of Castiglione di Sicilia and a vertical of Etna Rosso",
+        "Day 2 — Randazzo and Passopisciaro: centuries-old bush vines and lunch in the vineyard",
+        "Day 2 — Milo: the kingdom of Carricante, tasting of Etna Bianco Superiore",
+        "Day 3 — Ascent to the summit craters (with a guide) and a farewell glass in Taormina",
+      ],
+    },
+    visite: [
+      "Historic Etna family, visits and tastings",
+      "North-slope contrade, by reservation",
+      "Single contrade in purity, by appointment",
+      "Contemporary winery among the bush vines, by reservation",
+      "The oldest on Etna, visits and wine resort",
+    ],
+  },
+
+  salento: {
+    zona: "Puglia",
+    intro: [
+      "Italy's heel between the Ionian and the Adriatic: red earth, centuries-old olive trees and the Primitivo of Manduria.",
+      "Salento is the kingdom of Primitivo, which around Manduria gives full, generous reds, up to the DOCG sweet natural version, and of Negroamaro, which in Salice Salentino becomes a soft, velvety wine with a slightly bitter finish. It is also a land of stories to visit: a cooperative founded in 1932 with a museum devoted to Primitivo, 17th-century palaces housing historic cellars, restored masserie and rediscovered grapes such as Susumaniello, which found its interpreters in Brindisi.",
+    ],
+    tour: {
+      titolo: "Salento: Primitivo and Negroamaro",
+      durata: "2 days",
+      descrizione:
+        "From the Primitivo of Manduria to the Negroamaro of Salice Salentino, all the way to the Susumaniello of Brindisi: two days among a wine museum, historic palaces and family wineries.",
+      tappe: [
+        "Day 1 — Manduria: the Museo della Civiltà del Vino Primitivo and a tasting at the winery, then a walk through the old town",
+        "Day 1 — Dinner at a masseria with Primitivo paired with traditional Salento dishes",
+        "Day 2 — Salice Salentino: the winery in a 17th-century palace and Five Roses, the first rosé bottled in Italy",
+        "Day 2 — Guagnano: visit and tasting of Negroamaro and Primitivo at a family winery",
+        "Day 2 — Brindisi: Susumaniello at Tenute Rubino and a farewell glass near the port",
+      ],
+    },
+    visite: [
+      "Cooperative founded in 1932 with the Museo della Civiltà del Vino Primitivo, visits and tastings",
+      "Historic cellars in a 17th-century palace, visits by reservation",
+      "Family winery, visits and tastings by reservation",
+      "Winery visit with tasting, focus on Susumaniello",
+      "Restored 19th-century masseria, project on native grape varieties",
+    ],
+  },
+};
+
+/* Paesi per l'indice mondiale (nome e descrizione in inglese) */
+export const PAESI_EN = {
+  italia: { nome: "Italy", descr: "7 regions online — and growing" },
+  francia: { nome: "France", descr: "Burgundy, Bordeaux, Champagne, Rhône, Loire, Alsace" },
+  spagna: { nome: "Spain", descr: "Rioja, Ribera del Duero, Priorat, Jerez" },
+  usa: { nome: "United States", descr: "Napa Valley, Sonoma, Willamette Valley" },
+  argentina: { nome: "Argentina", descr: "Mendoza, Salta" },
+  cile: { nome: "Chile", descr: "Maipo, Colchagua, Casablanca" },
+  australia: { nome: "Australia", descr: "Barossa Valley, Yarra Valley, Margaret River" },
+};

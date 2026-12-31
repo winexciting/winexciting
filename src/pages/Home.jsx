@@ -1,9 +1,10 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { useI18n } from "../i18n.js";
 import { C, GRAD, IMG, SmartImage, SectionTitle, LogoSeal, ContactForm } from "../ui.jsx";
-import { REGIONI } from "../data/regioni.js";
 
 export default function Home() {
+  const { t, p, regioni: REGIONI } = useI18n();
   return (
     <>
       {/* ===== HERO ===== */}
@@ -58,12 +59,11 @@ export default function Home() {
               opacity: 0.92,
             }}
           >
-            Racconti, tour enogastronomici e video dalle regioni vitivinicole del mondo. Si parte
-            dall'Italia.
+            {t("hero_sub")}
           </p>
           <div style={{ display: "flex", gap: 16, flexWrap: "wrap" }}>
-            <Link to="/regioni" className="btn-lime">Esplora le regioni</Link>
-            <Link to="/tour" className="btn-ghost">Scopri i tour</Link>
+            <Link to={p.regions} className="btn-lime">{t("btn_explore")}</Link>
+            <Link to={p.tours} className="btn-ghost">{t("btn_tours")}</Link>
           </div>
         </div>
       </section>
@@ -71,7 +71,7 @@ export default function Home() {
       {/* ===== REGIONI ===== */}
       <section style={{ padding: "clamp(60px, 8vw, 100px) clamp(20px, 5vw, 64px)" }}>
         <div style={{ maxWidth: 1100, margin: "0 auto" }}>
-          <SectionTitle eyebrow="Regioni del vino" title="L'Italia, una regione alla volta" />
+          <SectionTitle eyebrow={t("regions_eyebrow")} title={t("regions_title")} />
           <div
             style={{
               display: "grid",
@@ -80,7 +80,7 @@ export default function Home() {
             }}
           >
             {REGIONI.map((r) => (
-              <Link key={r.slug} to={`/regioni/italia/${r.slug}`} className="region-card" style={{ height: 340 }}>
+              <Link key={r.slug} to={`${p.italy}/${r.slug}`} className="region-card" style={{ height: 340 }}>
                 <div style={{ position: "absolute", inset: 0 }} className="region-img">
                   <SmartImage img={r.img} alt={r.nome} />
                 </div>
@@ -107,7 +107,7 @@ export default function Home() {
                   >
                     {r.zona}
                   </div>
-                 <div style={{ fontSize: 13, fontWeight: 500, lineHeight: 1.4, minHeight: 36, marginBottom: 6, opacity: 0.95 }}>
+                  <div style={{ fontSize: 13, fontWeight: 500, lineHeight: 1.4, minHeight: 36, marginBottom: 6, opacity: 0.95 }}>
                     {r.vitigni.slice(0, 3).join(" · ")}
                   </div>
                   <p
@@ -131,7 +131,7 @@ export default function Home() {
             ))}
           </div>
           <div style={{ marginTop: 36, textAlign: "center" }}>
-            <Link to="/regioni" className="btn-ghost dark">Tutte le regioni del mondo</Link>
+            <Link to={p.regions} className="btn-ghost dark">{t("all_regions")}</Link>
           </div>
         </div>
       </section>
@@ -139,7 +139,7 @@ export default function Home() {
       {/* ===== TOUR (anteprima) ===== */}
       <section style={{ background: C.cremaScuro, padding: "clamp(60px, 8vw, 100px) clamp(20px, 5vw, 64px)" }}>
         <div style={{ maxWidth: 1100, margin: "0 auto" }}>
-          <SectionTitle eyebrow="Tour enogastronomici" title="Esperienze tra le vigne" />
+          <SectionTitle eyebrow={t("tours_eyebrow")} title={t("tours_title")} />
           <div
             style={{
               display: "grid",
@@ -148,7 +148,7 @@ export default function Home() {
             }}
           >
             {REGIONI.slice(0, 3).map((r) => (
-              <Link key={r.slug} to={`/regioni/italia/${r.slug}`} style={{ display: "block" }}>
+              <Link key={r.slug} to={`${p.italy}/${r.slug}`} style={{ display: "block" }}>
                 <article className="tour-card">
                   <div style={{ height: 190, overflow: "hidden" }}>
                     <div className="tour-img" style={{ width: "100%", height: "100%" }}>
@@ -194,7 +194,7 @@ export default function Home() {
                         marginTop: "auto",
                       }}
                     >
-                      Scopri di più →
+                      {t("discover_more")}
                     </span>
                   </div>
                 </article>
@@ -202,7 +202,7 @@ export default function Home() {
             ))}
           </div>
           <div style={{ marginTop: 36, textAlign: "center" }}>
-            <Link to="/tour" className="btn-ghost dark">Tutti i tour</Link>
+            <Link to={p.tours} className="btn-ghost dark">{t("all_tours")}</Link>
           </div>
         </div>
       </section>
@@ -210,7 +210,7 @@ export default function Home() {
       {/* ===== CONTATTO ===== */}
       <section id="contatti" style={{ padding: "clamp(60px, 8vw, 100px) clamp(20px, 5vw, 64px)", background: C.crema }}>
         <div style={{ maxWidth: 640, margin: "0 auto" }}>
-          <SectionTitle eyebrow="Scrivici" title="Hai una domanda o una proposta?" />
+          <SectionTitle eyebrow={t("contact_eyebrow")} title={t("contact_title")} />
           <ContactForm />
         </div>
       </section>
@@ -228,15 +228,12 @@ export default function Home() {
           <div style={{ marginBottom: 24 }}>
             <LogoSeal size={140} />
           </div>
-          <SectionTitle eyebrow="Il progetto" title="Diffondere la passione, un calice alla volta" light />
+          <SectionTitle eyebrow={t("project_eyebrow")} title={t("project_title")} light />
           <p style={{ fontSize: 17, lineHeight: 1.75, fontWeight: 300, opacity: 0.9, margin: "0 0 32px" }}>
-            Winexciting nasce dal piacere semplice di stappare una bottiglia e condividerla con chi
-            ami. Qui trovi territori raccontati con verità, tour selezionati per vivere le cantine
-            da dentro e un punto di partenza affidabile per il tuo prossimo viaggio enogastronomico:
-            si parte dall'Italia, con lo sguardo rivolto al mondo.
+            {t("project_text")}
           </p>
           <a href="https://instagram.com/winexciting" target="_blank" rel="noreferrer" className="btn-ghost">
-            Seguici su Instagram
+            {t("follow_ig")}
           </a>
         </div>
       </section>

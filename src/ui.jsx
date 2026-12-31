@@ -1,4 +1,5 @@
 import React from "react";
+import { useI18n } from "./i18n.js";
 
 /* ===== DESIGN TOKENS ===== */
 export const C = {
@@ -199,6 +200,7 @@ export function PageHero({ eyebrow, title, sub, img }) {
 
 /* Modulo di contatto (Formspree) */
 export function ContactForm() {
+  const { t } = useI18n();
   const [nome, setNome] = React.useState("");
   const [email, setEmail] = React.useState("");
   const [messaggio, setMessaggio] = React.useState("");
@@ -239,7 +241,7 @@ export function ContactForm() {
           borderRadius: 6,
         }}
       >
-        Messaggio inviato, grazie! Ti risponderemo il prima possibile.
+        {t("form_ok")}
       </div>
     );
   }
@@ -260,25 +262,25 @@ export function ContactForm() {
     <form onSubmit={invia}>
       <input
         type="text"
-        placeholder="Il tuo nome"
+        placeholder={t("form_name_ph")}
         value={nome}
         onChange={(e) => setNome(e.target.value)}
-        aria-label="Nome"
+        aria-label={t("form_name_aria")}
         style={inputStyle}
       />
       <input
         type="email"
-        placeholder="la-tua-email@esempio.it"
+        placeholder={t("form_email_ph")}
         value={email}
         onChange={(e) => setEmail(e.target.value)}
-        aria-label="Email"
+        aria-label={t("form_email_aria")}
         style={inputStyle}
       />
       <textarea
-        placeholder="Il tuo messaggio"
+        placeholder={t("form_msg_ph")}
         value={messaggio}
         onChange={(e) => setMessaggio(e.target.value)}
-        aria-label="Messaggio"
+        aria-label={t("form_msg_aria")}
         rows={5}
         style={{ ...inputStyle, resize: "vertical" }}
       />
@@ -288,11 +290,11 @@ export function ContactForm() {
         disabled={stato === "invio"}
         style={{ opacity: stato === "invio" ? 0.6 : 1, width: "100%" }}
       >
-        {stato === "invio" ? "Invio…" : "Invia messaggio"}
+        {stato === "invio" ? t("form_sending") : t("form_send")}
       </button>
       {stato === "errore" && (
         <p style={{ fontSize: 13, color: C.bordeaux, fontWeight: 600, marginTop: 14 }}>
-          Non siamo riusciti a inviare il messaggio. Riprova tra qualche istante.
+          {t("form_error")}
         </p>
       )}
     </form>
