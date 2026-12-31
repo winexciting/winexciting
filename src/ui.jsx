@@ -24,6 +24,7 @@ export const IMG = {
   valpolicella: "/images/valpolicella.jpg",
   bolgheri: "/images/bolgheri.jpg",
   salento: "/images/salento.jpg",
+  montalcino: "/images/montalcino.jpg",
 };
 
 /* Immagine con fallback elegante se il file non esiste ancora */
