@@ -225,6 +225,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/irpinia"/>
   </url>
   <url>
+    <loc>https://winexciting.com/regioni/italia/marsala</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/marsala"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/marsala"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/marsala"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/en/regions/italy/marsala</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/marsala"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/marsala"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/marsala"/>
+  </url>
+  <url>
     <loc>https://winexciting.com/tour</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
