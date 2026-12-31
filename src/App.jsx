@@ -1,7 +1,7 @@
 import React, { useEffect } from "react";
 import { BrowserRouter, Routes, Route, Link, NavLink, useLocation, Navigate } from "react-router-dom";
 import { C, GRAD, LogoSeal, GlobalStyle } from "./ui.jsx";
-import { useI18n, detectLang, switchPath } from "./i18n.js";
+import { useI18n, detectLang, switchPath, pageMeta } from "./i18n.js";
 import Home from "./pages/Home.jsx";
 import { RegioniIndex, PaeseItalia, RegioneDetail, TourIndex } from "./pages/Regioni.jsx";
 
@@ -40,6 +40,25 @@ function SeoManager() {
     add("it", it);
     add("en", switchPath(pathname, "en"));
     add("x-default", it);
+
+    /* Titolo, descrizione e anteprime social nella lingua della pagina */
+    const meta = pageMeta(pathname);
+    const lang = detectLang(pathname);
+    const setMeta = (attr, key, value) => {
+      let el = document.head.querySelector(`meta[${attr}="${key}"]`);
+      if (!el) {
+        el = document.createElement("meta");
+        el.setAttribute(attr, key);
+        document.head.appendChild(el);
+      }
+      el.setAttribute("content", value);
+    };
+    document.title = meta.title;
+    setMeta("name", "description", meta.description);
+    setMeta("property", "og:title", meta.title);
+    setMeta("property", "og:description", meta.description);
+    setMeta("property", "og:url", SITE + (pathname === "/" ? "" : pathname.replace(/\/+$/, "")));
+    setMeta("property", "og:locale", lang === "en" ? "en_US" : "it_IT");
   }, [pathname]);
   return null;
 }
