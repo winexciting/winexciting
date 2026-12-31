@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import { BrowserRouter, Routes, Route, Link, NavLink, useLocation, Navigate } from "react-router-dom";
 import { C, GRAD, LogoSeal, GlobalStyle } from "./ui.jsx";
 import { useI18n, detectLang, switchPath, pageMeta } from "./i18n.js";
@@ -115,58 +115,82 @@ function LangSwitch() {
   );
 }
 
+const HEADER_CSS = `
+  .wx-header { background: ${C.carbone}; padding: 0 clamp(20px, 5vw, 64px); display: flex; align-items: center; justify-content: space-between; height: 80px; position: sticky; top: 0; z-index: 50; border-bottom: 1px solid rgba(166,212,47,0.15); }
+  .wx-logo { display: flex; align-items: center; gap: 14px; }
+  .wx-logo-text { font-family: 'Fraunces', serif; font-size: 23px; font-weight: 500; background: ${GRAD}; -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .wx-right { display: flex; align-items: center; gap: 26px; }
+  .wx-nav { display: flex; align-items: center; gap: 26px; }
+  .wx-burger { display: none; background: none; border: 1px solid rgba(242,241,234,0.3); border-radius: 6px; width: 44px; height: 44px; padding: 0; cursor: pointer; align-items: center; justify-content: center; flex-direction: column; gap: 5px; }
+  .wx-burger span { display: block; width: 20px; height: 2px; background: ${C.crema}; border-radius: 2px; transition: transform .2s, opacity .2s; }
+  .wx-burger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .wx-burger.open span:nth-child(2) { opacity: 0; }
+  .wx-burger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  @media (max-width: 760px) {
+    .wx-header { height: 64px; }
+    .wx-logo { gap: 10px; }
+    .wx-logo svg { width: 38px; height: 38px; }
+    .wx-logo-text { font-size: 20px; }
+    .wx-right { gap: 12px; }
+    .wx-burger { display: inline-flex; }
+    .wx-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; background: ${C.carbone}; padding: 4px clamp(20px, 5vw, 64px) 16px; border-bottom: 1px solid rgba(166,212,47,0.15); box-shadow: 0 16px 32px rgba(0,0,0,0.35); }
+    .wx-nav.open { display: flex; }
+    .wx-nav .nav-link { display: block; padding: 16px 0; font-size: 14px; border-top: 1px solid rgba(242,241,234,0.08); }
+    .wx-nav .nav-link:first-child { border-top: none; }
+    .region-card { height: 310px !important; }
+  }
+  @media (max-width: 380px) {
+    .wx-logo-text { font-size: 18px; }
+    .wx-right { gap: 8px; }
+  }
+`;
+
 function Header() {
   const { t, p } = useI18n();
+  const { pathname, hash } = useLocation();
+  const [open, setOpen] = useState(false);
+  useEffect(() => { setOpen(false); }, [pathname, hash]);
   const nav = [
     { to: p.regions, label: t("nav_regions") },
     { to: p.tours, label: t("nav_tours") },
     { to: `${p.home}#il-progetto`, label: t("nav_project"), anchor: true },
     { to: `${p.home}#contatti`, label: t("nav_contact"), anchor: true },
   ];
+  const close = () => setOpen(false);
   return (
-    <header
-      style={{
-        background: C.carbone,
-        padding: "0 clamp(20px, 5vw, 64px)",
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "space-between",
-        height: 80,
-        position: "sticky",
-        top: 0,
-        zIndex: 50,
-        borderBottom: "1px solid rgba(166,212,47,0.15)",
-      }}
-    >
-      <Link to={p.home} style={{ display: "flex", alignItems: "center", gap: 14 }}>
+    <header className="wx-header">
+      <style>{HEADER_CSS}</style>
+      <Link to={p.home} className="wx-logo" onClick={close}>
         <LogoSeal size={48} withText={false} />
-        <span
-          style={{
-            fontFamily: "'Fraunces', serif",
-            fontSize: 23,
-            fontWeight: 500,
-            background: GRAD,
-            WebkitBackgroundClip: "text",
-            WebkitTextFillColor: "transparent",
-          }}
-        >
-          Winexciting
-        </span>
+        <span className="wx-logo-text">Winexciting</span>
       </Link>
-      <nav style={{ display: "flex", gap: 26, flexWrap: "wrap", alignItems: "center", justifyContent: "flex-end" }}>
-        {nav.map((v) =>
-          v.anchor ? (
-            <a key={v.to} className="nav-link" href={v.to}>
-              {v.label}
-            </a>
-          ) : (
-            <NavLink key={v.to} className={({ isActive }) => `nav-link${isActive ? " active" : ""}`} to={v.to}>
-              {v.label}
-            </NavLink>
-          )
-        )}
+      <div className="wx-right">
+        <nav className={`wx-nav${open ? " open" : ""}`}>
+          {nav.map((v) =>
+            v.anchor ? (
+              <a key={v.to} className="nav-link" href={v.to} onClick={close}>
+                {v.label}
+              </a>
+            ) : (
+              <NavLink key={v.to} className={({ isActive }) => `nav-link${isActive ? " active" : ""}`} to={v.to} onClick={close}>
+                {v.label}
+              </NavLink>
+            )
+          )}
+        </nav>
         <LangSwitch />
-      </nav>
+        <button
+          type="button"
+          className={`wx-burger${open ? " open" : ""}`}
+          aria-label="Menu"
+          aria-expanded={open}
+          onClick={() => setOpen((o) => !o)}
+        >
+          <span />
+          <span />
+          <span />
+        </button>
+      </div>
     </header>
   );
 }
