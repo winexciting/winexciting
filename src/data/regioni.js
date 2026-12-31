@@ -237,7 +237,7 @@ export const REGIONI = [
       ],
     },
     cantine: [
-      { nome: "Produttori di Manduria", comune: "Manduria (TA)", visite: "Cooperativa del 1932 con il Museo della Civiltà del Vino Primitivo, visite e degustazioni", sito: "museodelprimitivo.it" },
+      { nome: "Produttori di Manduria", comune: "Manduria (TA)", visite: "Cooperativa del 1932 con il Museo della Civiltà del Vino Primitivo, visite e degustazioni", sito: "www.produttoridimanduria.it" },
       { nome: "Leone de Castris", comune: "Salice Salentino (LE)", visite: "Cantine storiche in un palazzo del Seicento, visite su prenotazione", sito: "leonedecastris.com" },
       { nome: "Cantele", comune: "Guagnano (LE)", visite: "Cantina di famiglia, visite e degustazioni su prenotazione", sito: "cantele.it" },
       { nome: "Tenute Rubino", comune: "Brindisi (BR)", visite: "Visita in cantina con degustazione, focus sul Susumaniello", sito: "tenuterubino.com" },
