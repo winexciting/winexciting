@@ -161,6 +161,38 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/salento"/>
   </url>
   <url>
+    <loc>https://winexciting.com/regioni/italia/montalcino</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/montalcino"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/montalcino"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/montalcino"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/en/regions/italy/montalcino</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/montalcino"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/montalcino"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/montalcino"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/regioni/italia/prosecco</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/prosecco"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/prosecco"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/prosecco"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/en/regions/italy/prosecco</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/prosecco"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/prosecco"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/prosecco"/>
+  </url>
+  <url>
     <loc>https://winexciting.com/tour</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
