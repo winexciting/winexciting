@@ -83,7 +83,7 @@ const TEXT = {
 
     it_eyebrow: "Italia",
     it_title: "L'Italia, una regione alla volta",
-    it_sub: "Undici territori online, ognuno con i suoi vitigni, le sue denominazioni, un tour consigliato e le cantine da visitare.",
+    it_sub: "Dodici territori online, ognuno con i suoi vitigni, le sue denominazioni, un tour consigliato e le cantine da visitare.",
     wineries: "cantine",
 
     grapes: "Vitigni principali",
@@ -148,7 +148,7 @@ const TEXT = {
 
     it_eyebrow: "Italy",
     it_title: "Italy, one region at a time",
-    it_sub: "Eleven territories online, each with its grapes, appellations, a recommended tour and the wineries to visit.",
+    it_sub: "Twelve territories online, each with its grapes, appellations, a recommended tour and the wineries to visit.",
     wineries: "wineries",
 
     grapes: "Main grape varieties",
@@ -216,7 +216,7 @@ const META = {
     italy: {
       title: "Regioni del vino in Italia: vitigni, cantine e tour | Winexciting",
       description:
-        "Undici territori del vino italiano con vitigni, denominazioni, un tour consigliato e le cantine da visitare: Langhe, Alto Adige, Prosecco, Chianti Classico, Irpinia e altri.",
+        "Dodici territori del vino italiano con vitigni, denominazioni, un tour consigliato e le cantine da visitare: Langhe, Alto Adige, Prosecco, Chianti Classico, Irpinia e altri.",
     },
     tours: {
       title: "Tour enogastronomici in Italia | Winexciting",
@@ -242,7 +242,7 @@ const META = {
     italy: {
       title: "Italian wine regions: grapes, wineries and tours | Winexciting",
       description:
-        "Eleven Italian wine territories with grapes, appellations, a recommended tour and wineries to visit: Langhe, Alto Adige, Prosecco, Chianti Classico, Irpinia and more.",
+        "Twelve Italian wine territories with grapes, appellations, a recommended tour and wineries to visit: Langhe, Alto Adige, Prosecco, Chianti Classico, Irpinia and more.",
     },
     tours: {
       title: "Food and wine tours in Italy | Winexciting",
