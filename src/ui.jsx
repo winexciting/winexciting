@@ -25,6 +25,7 @@ export const IMG = {
   bolgheri: "/images/bolgheri.jpg",
   salento: "/images/salento.jpg",
   montalcino: "/images/montalcino.jpg",
+  prosecco: "/images/prosecco.jpg",
 };
 
 /* Immagine con fallback elegante se il file non esiste ancora */
