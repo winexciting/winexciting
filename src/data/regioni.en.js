@@ -190,6 +190,32 @@ export const REGIONI_EN = {
       "Restored 19th-century masseria, project on native grape varieties",
     ],
   },
+  prosecco: {
+    intro: [
+      "The UNESCO hills: between Conegliano and Valdobbiadene the vineyards climb impossibly steep slopes, and Prosecco Superiore becomes a landscape to travel through.",
+      "This is the home of Conegliano Valdobbiadene Prosecco Superiore DOCG (DOC since 1969, DOCG since 2009), made from Glera grown on steep hillsides: the Rive, from the most precipitous vineyards, and Cartizze, the area's grand cru, just 108 hectares between Santo Stefano and Saccol. Since 2019 the hills have been a UNESCO World Heritage Site. The Strada del Prosecco, created in 1966 as the first wine road recognised in Italy, links Conegliano, where Italy's first School of Oenology was founded in 1876, with Valdobbiadene, passing through Refrontolo, Follina and Cison di Valmarino.",
+    ],
+    tour: {
+      titolo: "Prosecco: the Strada del Prosecco",
+      durata: "2 days",
+      descrizione:
+        "From Conegliano to Valdobbiadene along Italy's first wine road: villages, a 17th-century mill, a Cistercian abbey and the wineries where Prosecco Superiore is born.",
+      tappe: [
+        "Day 1 — Conegliano: the old town and the starting point of the Strada del Prosecco",
+        "Day 1 — Refrontolo: the Molinetto della Croda, a 17th-century mill set in the rock, and a lunch of local products",
+        "Day 1 — Follina and Cison di Valmarino: the Cistercian abbey and the village of Castel Brando",
+        "Day 2 — Valdobbiadene: a visit and tasting at a historic winery and the vineyards of Cartizze",
+        "Day 2 — Parco della Filandetta: the former silk mill with winery, organic vineyard and tasting room (by reservation)",
+      ],
+    },
+    visite: [
+      "One of the oldest wineries in Valdobbiadene (1919), visits by reservation",
+      "Historic winery in the Cartizze area, visits and tastings by reservation",
+      "Parco della Filandetta: a former silk mill with winery and organic vineyard, by reservation",
+      "Winery founded in 1950 with a small Cartizze vineyard, visits and tastings",
+      "Single-vineyard Prosecco (Vigneto Giardino), visits by reservation",
+    ],
+  },
   montalcino: {
     intro: [
       "Above the Val d'Orcia: the home of Brunello, with a 14th-century fortress and Sangiovese vines stretching to the horizon.",
@@ -221,7 +247,7 @@ export const REGIONI_EN = {
 
 /* Paesi per l'indice mondiale (nome e descrizione in inglese) */
 export const PAESI_EN = {
-  italia: { nome: "Italy", descr: "8 regions online — and growing" },
+  italia: { nome: "Italy", descr: "9 regions online — and growing" },
   francia: { nome: "France", descr: "Burgundy, Bordeaux, Champagne, Rhône, Loire, Alsace" },
   spagna: { nome: "Spain", descr: "Rioja, Ribera del Duero, Priorat, Jerez" },
   usa: { nome: "United States", descr: "Napa Valley, Sonoma, Willamette Valley" },
