@@ -220,8 +220,8 @@ export const REGIONI = [
       "Salento IGT",
     ],
     intro: [
-      "Il tacco d'Italia è una terra rossa punteggiata di ulivi secolari e viti ad alberello, tra lo Ionio e l'Adriatico. Il Salento è il regno del Primitivo, che attorno a Manduria dà rossi pieni e generosi, fino alla versione dolce naturale DOCG, e del Negroamaro, che a Salice Salentino diventa vino morbido e vellutato, con un fondo leggermente amarognolo.",
-      "È anche un territorio di storie da visitare: una cooperativa del 1932 con un museo dedicato alla civiltà del Primitivo, palazzi seicenteschi che custodiscono cantine storiche, masserie restaurate e vitigni riscoperti come il Susumaniello, che a Brindisi ha trovato i suoi interpreti.",
+      "Il tacco d'Italia tra Ionio e Adriatico: terra rossa, ulivi secolari e il Primitivo di Manduria.",
+      "Il Salento è il regno del Primitivo, che attorno a Manduria dà rossi pieni e generosi, fino alla versione dolce naturale DOCG, e del Negroamaro, che a Salice Salentino diventa vino morbido e vellutato, con un fondo leggermente amarognolo. È anche un territorio di storie da visitare: una cooperativa del 1932 con un museo dedicato al Primitivo, palazzi seicenteschi che custodiscono cantine storiche, masserie restaurate e vitigni riscoperti come il Susumaniello, che a Brindisi ha trovato i suoi interpreti.",
     ],
     tour: {
       titolo: "Salento: Primitivo e Negroamaro",
