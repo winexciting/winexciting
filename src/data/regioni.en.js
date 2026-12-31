@@ -1,4 +1,3 @@
-
 /* ============================================================
    WINEXCITING — Traduzioni inglesi delle regioni
    Chiave = slug della regione in regioni.js.
@@ -7,7 +6,7 @@
    Se una regione non è qui, il sito mostra l'italiano.
    Nota: la card in home mostra intro[0] fino ai due punti (:).
    ============================================================ */
- 
+
 export const REGIONI_EN = {
   langhe: {
     intro: [
@@ -34,7 +33,7 @@ export const REGIONI_EN = {
       "Historic winery in the centre of Alba, by reservation",
     ],
   },
- 
+
   franciacorta: {
     intro: [
       "Less than an hour from Milan, between Lake Iseo and the moraine hills, Franciacorta is the home of Italian metodo classico: second fermentation in the bottle, long ageing on the lees and a style that holds its own against Champagne.",
@@ -60,7 +59,7 @@ export const REGIONI_EN = {
       "Tastings in a former brick kiln, by reservation",
     ],
   },
- 
+
   valpolicella: {
     intro: [
       "Behind Verona, among marogne (dry-stone walls) and cherry trees, Valpolicella is the land of appassimento: grapes rest for months in fruttai (drying lofts) before becoming Amarone, one of Italy's most celebrated and powerful reds.",
@@ -86,7 +85,7 @@ export const REGIONI_EN = {
       "Historic family of Valpolicella Classica, visits by reservation",
     ],
   },
- 
+
   "chianti-classico": {
     intro: [
       "Between Florence and Siena, Chianti Classico is the very image of Tuscany: rolling hills, cypresses, stone villages and the Gallo Nero (the Black Rooster) that has marked the wines of this territory since the 14th century.",
@@ -112,7 +111,7 @@ export const REGIONI_EN = {
       "Thousand-year-old abbey, visits and cooking classes",
     ],
   },
- 
+
   bolgheri: {
     intro: [
       "A five-kilometre avenue of cypresses, the sea a step away and vineyards that rewrote the history of Italian wine: Bolgheri is the home of the Super Tuscans, born in the 1970s from the idea of planting Bordeaux varieties on the Tuscan coast.",
@@ -138,7 +137,7 @@ export const REGIONI_EN = {
       "Historic hill between woods and sea, by reservation",
     ],
   },
- 
+
   etna: {
     intro: [
       "Vineyards up to a thousand metres above sea level, lava-stone terraces and centuries-old bush vines that survived phylloxera: on Etna, heroic viticulture is practised on Europe's tallest active volcano.",
@@ -164,7 +163,7 @@ export const REGIONI_EN = {
       "The oldest on Etna, visits and wine resort",
     ],
   },
- 
+
   salento: {
     intro: [
       "Italy's heel between the Ionian and the Adriatic: red earth, centuries-old olive trees and the Primitivo of Manduria.",
@@ -191,11 +190,38 @@ export const REGIONI_EN = {
       "Restored 19th-century masseria, project on native grape varieties",
     ],
   },
+  montalcino: {
+    intro: [
+      "Above the Val d'Orcia: the home of Brunello, with a 14th-century fortress and Sangiovese vines stretching to the horizon.",
+      "Brunello was born in the mid-19th century from the studies of Clemente Santi and his grandson Ferruccio Biondi Santi on Sangiovese Grosso, and in 1980 it was among the first Italian wines to earn the DOCG. It is made only from Sangiovese and reaches the market at least five years after the harvest; Rosso di Montalcino, from the same grape, is the version to drink earlier. All around lies the Val d'Orcia: the Romanesque abbey of Sant'Antimo, the villages of Sant'Angelo in Colle and Castelnuovo dell'Abate, cypress trees on the hills.",
+    ],
+    tour: {
+      titolo: "Montalcino: Brunello and the Val d'Orcia",
+      durata: "2 days",
+      descrizione:
+        "From the hill town to the cradle of Brunello, from the slopes of Sant'Angelo in Colle to the abbey of Sant'Antimo: two days among historic wineries, views and Tuscan tables.",
+      tappe: [
+        "Day 1 — Montalcino: the fortress, the lanes and a wine bar to compare Rosso and Brunello",
+        "Day 1 — Tenuta Greppo: a visit to the historic winery where Brunello was born (by reservation)",
+        "Day 2 — Sant'Angelo in Colle: the Renaissance estate of Argiano and lunch in a village trattoria",
+        "Day 2 — Castelnuovo dell'Abate: the Abbey of Sant'Antimo, a Romanesque masterpiece, and the Mastrojanni winery",
+        "Day 2 — Podere Le Ripi: private visit and tasting of biodynamic wines (by reservation)",
+      ],
+    },
+    visite: [
+      "The historic winery where Brunello was born, visits by reservation",
+      "Winery near the Abbey of Sant'Antimo, with wine resort and restaurant",
+      "Biodynamic winery, private visits and tastings by reservation",
+      "Renaissance estate with villa and cellars, visits by reservation",
+      "Single-vineyard Brunello at Podere Fiesole, tastings by reservation",
+      "Wine Experience between the Capanna vineyard and the cellar",
+    ],
+  },
 };
- 
+
 /* Paesi per l'indice mondiale (nome e descrizione in inglese) */
 export const PAESI_EN = {
-  italia: { nome: "Italy", descr: "7 regions online — and growing" },
+  italia: { nome: "Italy", descr: "8 regions online — and growing" },
   francia: { nome: "France", descr: "Burgundy, Bordeaux, Champagne, Rhône, Loire, Alsace" },
   spagna: { nome: "Spain", descr: "Rioja, Ribera del Duero, Priorat, Jerez" },
   usa: { nome: "United States", descr: "Napa Valley, Sonoma, Willamette Valley" },
@@ -203,4 +229,3 @@ export const PAESI_EN = {
   cile: { nome: "Chile", descr: "Maipo, Colchagua, Casablanca" },
   australia: { nome: "Australia", descr: "Barossa Valley, Yarra Valley, Margaret River" },
 };
- 
