@@ -192,6 +192,87 @@ export function getPaesi(lang) {
   return PAESI.map((p) => ({ ...p, ...(tr[p.slug] || {}) }));
 }
 
+/* ============================================================
+   Titolo e descrizione per Google, per lingua e per pagina
+   ============================================================ */
+const trunc = (txt, n = 155) => {
+  if (txt.length <= n) return txt;
+  const cut = txt.slice(0, n).replace(/\s+\S*$/, "");
+  return cut.replace(/[,;:.\s]+$/, "") + "…";
+};
+
+const META = {
+  it: {
+    home: {
+      title: "Winexciting · Endless Passion — Tour enogastronomici e regioni del vino",
+      description:
+        "Racconti, tour enogastronomici e video dalle regioni vitivinicole del mondo, partendo dall'Italia. Langhe, Chianti Classico, Franciacorta, Etna e molto altro.",
+    },
+    regions: {
+      title: "Regioni del vino del mondo | Winexciting",
+      description:
+        "Ogni paese ha le sue colline, i suoi vitigni e le sue storie. Si parte dall'Italia: scopri le regioni del vino e i territori da visitare.",
+    },
+    italy: {
+      title: "Regioni del vino in Italia: vitigni, cantine e tour | Winexciting",
+      description:
+        "Sette territori del vino italiano con vitigni, denominazioni, un tour consigliato e le cantine da visitare: Langhe, Chianti Classico, Etna, Salento e altri.",
+    },
+    tours: {
+      title: "Tour enogastronomici in Italia | Winexciting",
+      description:
+        "Itinerari di uno, due o tre giorni nelle regioni del vino: cantine, borghi, tavole e panorami.",
+    },
+    region: (r) => ({
+      title: `${r.nome} — cantine, vitigni e tour | Winexciting`,
+      description: trunc(r.intro[0]),
+    }),
+  },
+  en: {
+    home: {
+      title: "Winexciting · Endless Passion — Food and wine tours and wine regions",
+      description:
+        "Stories, food and wine tours and videos from the world's wine regions, starting from Italy. Langhe, Chianti Classico, Franciacorta, Etna and much more.",
+    },
+    regions: {
+      title: "Wine regions of the world | Winexciting",
+      description:
+        "Every country has its own hills, grapes and stories. We start with Italy: discover the wine regions and territories to visit.",
+    },
+    italy: {
+      title: "Italian wine regions: grapes, wineries and tours | Winexciting",
+      description:
+        "Seven Italian wine territories with grapes, appellations, a recommended tour and wineries to visit: Langhe, Chianti Classico, Etna, Salento and more.",
+    },
+    tours: {
+      title: "Food and wine tours in Italy | Winexciting",
+      description:
+        "Itineraries of one, two or three days in wine regions: wineries, villages, tables and views.",
+    },
+    region: (r) => ({
+      title: `${r.nome} wine region — wineries, grapes and tour | Winexciting`,
+      description: trunc(r.intro[0]),
+    }),
+  },
+};
+
+export function pageMeta(pathname) {
+  const lang = detectLang(pathname);
+  const m = META[lang];
+  const clean = pathname.length > 1 ? pathname.replace(/\/+$/, "") : pathname;
+  const R = ROUTES[lang];
+  if (clean === R.home) return m.home;
+  if (clean === R.regions) return m.regions;
+  if (clean === R.italy) return m.italy;
+  if (clean === R.tours) return m.tours;
+  if (clean.startsWith(R.italy + "/")) {
+    const slug = clean.slice(R.italy.length + 1);
+    const r = getRegioni(lang).find((x) => x.slug === slug);
+    if (r) return m.region(r);
+  }
+  return m.home;
+}
+
 export function useI18n() {
   const { pathname } = useLocation();
   const lang = detectLang(pathname);
