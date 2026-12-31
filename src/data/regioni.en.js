@@ -138,6 +138,32 @@ export const REGIONI_EN = {
     ],
   },
 
+  marsala: {
+    intro: [
+      "The wine of the salt pans: in the far west of Sicily, among nineteenth-century bagli and salt pools, Marsala is born, the wine that has travelled the world since 1773.",
+      "The story begins in 1773, when the English merchant John Woodhouse landed in the port of Marsala and discovered the perpetual wine; after him came Ingham and Whitaker and, in 1833, Vincenzo Florio. Marsala is made from local white grapes such as Grillo, Catarratto, Inzolia and Damaschino, with the Rubino version from red grapes, and ages for years in oak casks. Grillo, a cross between Catarratto and Zibibbo, is today the symbol of the area's revival. Around the town lie the Stagnone lagoon, the salt pans with their windmills and the island of Mozia.",
+    ],
+    tour: {
+      titolo: "Marsala: between salt pans and bagli",
+      durata: "2 days",
+      descrizione:
+        "From the historic cellars by the sea to the Stagnone salt pans, then Mozia and the Samperi baglio: Marsala where it was born.",
+      tappe: [
+        "Day 1 — Marsala: the old town, Porta Garibaldi and the Florio cellars by the sea",
+        "Day 1 — Cantine Pellegrino: the historic casks and the terrace over the Egadi islands",
+        "Day 1 — Stagnone salt pans: windmills and sunset over the pools",
+        "Day 2 — Mozia: the Phoenician island of San Pantaleo, in the Stagnone lagoon",
+        "Day 2 — Contrada Samperi: Marco De Bartoli's baglio and the Vecchio Samperi",
+        "Day 2 — Donnafugata's historic cellars: casks, tasting and a last glass",
+      ],
+    },
+    visite: [
+      "Founded in 1833, winery in a nineteenth-century baglio by the sea, guided visits with tasting",
+      "Founded in 1880, historic casks and a terrace over the Egadi islands, visits and tastings",
+      "The Rallo family's historic cellars in town, visits and tastings all year round",
+      "Baglio in Contrada Samperi, Vecchio Samperi and perpetual wine, visits and tastings",
+    ],
+  },
   etna: {
     intro: [
       "Vineyards up to a thousand metres above sea level, lava-stone terraces and centuries-old bush vines that survived phylloxera: on Etna, heroic viticulture is practised on Europe's tallest active volcano.",
@@ -300,7 +326,7 @@ export const REGIONI_EN = {
 
 /* Paesi per l'indice mondiale (nome e descrizione in inglese) */
 export const PAESI_EN = {
-  italia: { nome: "Italy", descr: "11 regions online — and growing" },
+  italia: { nome: "Italy", descr: "12 regions online — and growing" },
   francia: { nome: "France", descr: "Burgundy, Bordeaux, Champagne, Rhône, Loire, Alsace" },
   spagna: { nome: "Spain", descr: "Rioja, Ribera del Duero, Priorat, Jerez" },
   usa: { nome: "United States", descr: "Napa Valley, Sonoma, Willamette Valley" },
