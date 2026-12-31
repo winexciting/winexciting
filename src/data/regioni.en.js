@@ -164,6 +164,32 @@ export const REGIONI_EN = {
     ],
   },
 
+  irpinia: {
+    intro: [
+      "Irpinia of the three DOCGs: in inland Campania, among hills and stone villages, Taurasi, Fiano di Avellino and Greco di Tufo are born.",
+      "Irpinia corresponds roughly to the province of Avellino and is the heart of Campanian wine: Taurasi, from Aglianico, must age for at least 36 months, 12 of them in wood, while Fiano di Avellino and Greco di Tufo are ancient whites that can age. Alongside the three DOCGs comes the Irpinia DOC, recognised in 2005, which also covers Falanghina and Coda di Volpe. The wineries sit in hill villages between the Sabato and Calore valleys, a few kilometres from one another.",
+    ],
+    tour: {
+      titolo: "Irpinia: the land of the three DOCGs",
+      durata: "2 days",
+      descrizione:
+        "From Atripalda to Mirabella Eclano among historic cellars and signature estates: Fiano, Greco and Aglianico where they are born.",
+      tappe: [
+        "Day 1 — Atripalda: the old Mastroberardino cellars and the company museum",
+        "Day 1 — Sorbo Serpico: Feudi di San Gregorio and Borgo San Gregorio",
+        "Day 1 — San Michele di Serino: the terrace of Villa Raiano over the Sabato valley",
+        "Day 2 — Montefusco: the village and the Terredora winery, at the centre of the three DOCGs",
+        "Day 2 — Mirabella Eclano: the Quintodecimo villa-winery among the Aglianico vineyards",
+      ],
+    },
+    visite: [
+      "Historic Irpinian family, old cellars and company museum, visits by reservation",
+      "Winery founded in 1986 with contemporary architecture and Borgo San Gregorio, visits with tasting",
+      "Winery on a hilltop above the Sabato valley, with a panoramic terrace and tastings",
+      "Family winery in Montefusco, at the centre of the three Irpinian DOCGs",
+      "Luigi Moio's villa-winery surrounded by vineyards, visits by reservation",
+    ],
+  },
   salento: {
     intro: [
       "Italy's heel between the Ionian and the Adriatic: red earth, centuries-old olive trees and the Primitivo of Manduria.",
@@ -274,7 +300,7 @@ export const REGIONI_EN = {
 
 /* Paesi per l'indice mondiale (nome e descrizione in inglese) */
 export const PAESI_EN = {
-  italia: { nome: "Italy", descr: "10 regions online — and growing" },
+  italia: { nome: "Italy", descr: "11 regions online — and growing" },
   francia: { nome: "France", descr: "Burgundy, Bordeaux, Champagne, Rhône, Loire, Alsace" },
   spagna: { nome: "Spain", descr: "Rioja, Ribera del Duero, Priorat, Jerez" },
   usa: { nome: "United States", descr: "Napa Valley, Sonoma, Willamette Valley" },
