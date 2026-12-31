@@ -1,15 +1,15 @@
+
 /* ============================================================
    WINEXCITING — Traduzioni inglesi delle regioni
    Chiave = slug della regione in regioni.js.
-   Campi: zona, denominazioni (opzionale), intro[2], tour{...},
+   Campi: denominazioni (opzionale), intro[2], tour{...},
    visite[5] = descrizioni delle 5 cantine, nello stesso ordine.
    Se una regione non è qui, il sito mostra l'italiano.
    Nota: la card in home mostra intro[0] fino ai due punti (:).
    ============================================================ */
-
+ 
 export const REGIONI_EN = {
   langhe: {
-    zona: "Piedmont",
     intro: [
       "UNESCO-listed hills, autumn fog and the white truffle of Alba: the Langhe are the noble heart of Italian wine. Here Nebbiolo gives life to Barolo and Barbaresco, reds able to age for decades, made from a constellation of small crus that locals call 'sorì'.",
       "It is a land of farmers turned legends, where every village — La Morra, Serralunga, Castiglione Falletto, Neive — tells a different shade of the same grape. Best enjoyed slowly, between a cellar carved into the tufa and a merenda sinoira, the Piedmontese evening snack, at sunset.",
@@ -34,9 +34,8 @@ export const REGIONI_EN = {
       "Historic winery in the centre of Alba, by reservation",
     ],
   },
-
+ 
   franciacorta: {
-    zona: "Lombardy",
     intro: [
       "Less than an hour from Milan, between Lake Iseo and the moraine hills, Franciacorta is the home of Italian metodo classico: second fermentation in the bottle, long ageing on the lees and a style that holds its own against Champagne.",
       "The area is compact and perfect to explore by bike: elegant maisons, vineyards kept like gardens and the lake always on the horizon. Ideal for a sparkling weekend, even for those starting from scratch.",
@@ -61,9 +60,8 @@ export const REGIONI_EN = {
       "Tastings in a former brick kiln, by reservation",
     ],
   },
-
+ 
   valpolicella: {
-    zona: "Veneto",
     intro: [
       "Behind Verona, among marogne (dry-stone walls) and cherry trees, Valpolicella is the land of appassimento: grapes rest for months in fruttai (drying lofts) before becoming Amarone, one of Italy's most celebrated and powerful reds.",
       "The three valleys — Fumane, Marano and Negrar — hold Venetian villas, Romanesque parish churches and wineries ranging from artisanal garages to large maisons. And Verona, with its Arena, is a quarter of an hour away.",
@@ -88,9 +86,8 @@ export const REGIONI_EN = {
       "Historic family of Valpolicella Classica, visits by reservation",
     ],
   },
-
+ 
   "chianti-classico": {
-    zona: "Tuscany",
     intro: [
       "Between Florence and Siena, Chianti Classico is the very image of Tuscany: rolling hills, cypresses, stone villages and the Gallo Nero (the Black Rooster) that has marked the wines of this territory since the 14th century.",
       "Here Sangiovese finds its most elegant expression, among medieval castles turned into wineries and parish churches hidden in the woods. Greve, Panzano, Radda, Gaiole and Castellina are the stops of a timeless itinerary.",
@@ -115,9 +112,8 @@ export const REGIONI_EN = {
       "Thousand-year-old abbey, visits and cooking classes",
     ],
   },
-
+ 
   bolgheri: {
-    zona: "Tuscany",
     intro: [
       "A five-kilometre avenue of cypresses, the sea a step away and vineyards that rewrote the history of Italian wine: Bolgheri is the home of the Super Tuscans, born in the 1970s from the idea of planting Bordeaux varieties on the Tuscan coast.",
       "Sassicaia, Ornellaia, Masseto: names that put Italy on the maps of collectors worldwide. But Bolgheri is also a tiny, romantic village, perfect for a weekend of wine and Maremma.",
@@ -142,9 +138,8 @@ export const REGIONI_EN = {
       "Historic hill between woods and sea, by reservation",
     ],
   },
-
+ 
   etna: {
-    zona: "Sicily",
     intro: [
       "Vineyards up to a thousand metres above sea level, lava-stone terraces and centuries-old bush vines that survived phylloxera: on Etna, heroic viticulture is practised on Europe's tallest active volcano.",
       "The Nerello grapes give reds of almost Burgundian elegance, Carricante vertical, saline whites. The contrade — Passopisciaro, Solicchiata, Milo — are the 'crus' of one of the most exciting areas in world wine, among lava flows and Baroque towns.",
@@ -169,9 +164,8 @@ export const REGIONI_EN = {
       "The oldest on Etna, visits and wine resort",
     ],
   },
-
+ 
   salento: {
-    zona: "Puglia",
     intro: [
       "Italy's heel between the Ionian and the Adriatic: red earth, centuries-old olive trees and the Primitivo of Manduria.",
       "Salento is the kingdom of Primitivo, which around Manduria gives full, generous reds, up to the DOCG sweet natural version, and of Negroamaro, which in Salice Salentino becomes a soft, velvety wine with a slightly bitter finish. It is also a land of stories to visit: a cooperative founded in 1932 with a museum devoted to Primitivo, 17th-century palaces housing historic cellars, restored masserie and rediscovered grapes such as Susumaniello, which found its interpreters in Brindisi.",
@@ -198,7 +192,7 @@ export const REGIONI_EN = {
     ],
   },
 };
-
+ 
 /* Paesi per l'indice mondiale (nome e descrizione in inglese) */
 export const PAESI_EN = {
   italia: { nome: "Italy", descr: "7 regions online — and growing" },
@@ -209,3 +203,4 @@ export const PAESI_EN = {
   cile: { nome: "Chile", descr: "Maipo, Colchagua, Casablanca" },
   australia: { nome: "Australia", descr: "Barossa Valley, Yarra Valley, Margaret River" },
 };
+ 
