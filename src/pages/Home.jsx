@@ -107,10 +107,23 @@ export default function Home() {
                   >
                     {r.zona}
                   </div>
-                  <div style={{ fontSize: 13, fontWeight: 500, marginBottom: 6, opacity: 0.95 }}>
+                 <div style={{ fontSize: 13, fontWeight: 500, lineHeight: 1.4, minHeight: 36, marginBottom: 6, opacity: 0.95 }}>
                     {r.vitigni.slice(0, 3).join(" · ")}
                   </div>
-                  <p style={{ fontSize: 13, lineHeight: 1.5, fontWeight: 300, margin: 0, opacity: 0.85 }}>
+                  <p
+                    style={{
+                      fontSize: 13,
+                      lineHeight: 1.5,
+                      fontWeight: 300,
+                      margin: 0,
+                      opacity: 0.85,
+                      minHeight: 78,
+                      display: "-webkit-box",
+                      WebkitLineClamp: 4,
+                      WebkitBoxOrient: "vertical",
+                      overflow: "hidden",
+                    }}
+                  >
                     {r.intro[0].split(":")[0]}.
                   </p>
                 </div>
