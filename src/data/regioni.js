@@ -74,6 +74,41 @@ export const REGIONI = [
     ],
   },
   {
+    slug: "alto-adige",
+    nome: "Alto Adige",
+    zona: "Trentino-Alto Adige",
+    paese: "italia",
+    img: "altoadige",
+    coord: [46.45, 11.3],
+    vitigni: ["Lagrein", "Schiava", "Gewürztraminer", "Pinot Bianco"],
+    denominazioni: ["Alto Adige DOC", "Santa Maddalena", "Terlano", "Valle Isarco"],
+    intro: [
+      "Vigneti tra le Alpi: dalle colline di Bolzano alle terrazze della Valle Isarco, l'Alto Adige è uno dei territori più vari del vino italiano.",
+      "L'Alto Adige DOC si divide in sottozone — Colli di Bolzano, Meranese, Santa Maddalena, Terlano, Valle Isarco e Valle Venosta — e racconta tre vitigni autoctoni: Schiava, Lagrein e Gewürztraminer, che prende il nome da Termeno (Tramin in tedesco). Accanto a loro Pinot Bianco, Sauvignon e Riesling, per bianchi freschi e longevi. La Strada del Vino dell'Alto Adige, fondata nel 1964 e una delle più antiche d'Italia, scende da Bolzano verso sud tra Caldaro, Termeno e Magrè; più a nord, in Valle Isarco, l'Abbazia di Novacella produce vino dal 1142.",
+    ],
+    tour: {
+      titolo: "Alto Adige: la Strada del Vino",
+      durata: "3 giorni",
+      descrizione:
+        "Da Terlano a Magrè lungo la Strada del Vino, con una salita finale in Valle Isarco: bianchi longevi, Lagrein, Gewürztraminer e una cantina monastica del 1142.",
+      tappe: [
+        "Giorno 1 — Terlano: la cantina cooperativa e i suoi bianchi da invecchiamento",
+        "Giorno 1 — Bolzano: il centro storico e un calice di Lagrein",
+        "Giorno 2 — Caldaro: il lago, il Museo del Vino e la tenuta biodinamica di Manincor",
+        "Giorno 2 — Termeno: il paese del Gewürztraminer e la sua cantina cooperativa",
+        "Giorno 2 — Magrè: la tenuta Löwengang di Alois Lageder, al sud della Strada del Vino",
+        "Giorno 3 — Valle Isarco: l'Abbazia di Novacella, i suoi vigneti e i bianchi di montagna",
+      ],
+    },
+    cantine: [
+      { nome: "Cantina Terlano", comune: "Terlano (BZ)", visite: "Cooperativa del 1893 nota per i bianchi longevi, visite guidate su richiesta", sito: "cantina-terlano.com" },
+      { nome: "Manincor", comune: "Caldaro (BZ)", visite: "Tenuta biodinamica con la cantina costruita sotto le vigne, visite su prenotazione", sito: "manincor.com" },
+      { nome: "Cantina Tramin", comune: "Termeno (BZ)", visite: "Cooperativa del 1898 nel paese del Gewürztraminer, wine shop e visite guidate", sito: "cantinatramin.it" },
+      { nome: "Alois Lageder", comune: "Magrè (BZ)", visite: "Tenuta Löwengang tra arte e biodinamica, visite su richiesta", sito: "aloislageder.eu" },
+      { nome: "Abbazia di Novacella", comune: "Varna (BZ)", visite: "Cantina monastica attiva dal 1142, visite ai vigneti con degustazione su prenotazione", sito: "kloster-neustift.it" },
+    ],
+  },
+  {
     slug: "valpolicella",
     nome: "Valpolicella",
     zona: "Veneto",
@@ -318,7 +353,7 @@ export const REGIONI = [
 
 /* Paesi per l'indice mondiale: quelli senza "attivo" appaiono come "in arrivo" */
 export const PAESI = [
-  { slug: "italia", nome: "Italia", attivo: true, descr: "9 regioni online — si cresce" },
+  { slug: "italia", nome: "Italia", attivo: true, descr: "10 regioni online — si cresce" },
   { slug: "francia", nome: "Francia", attivo: false, descr: "Borgogna, Bordeaux, Champagne, Rodano, Loira, Alsazia" },
   { slug: "spagna", nome: "Spagna", attivo: false, descr: "Rioja, Ribera del Duero, Priorat, Jerez" },
   { slug: "usa", nome: "Stati Uniti", attivo: false, descr: "Napa Valley, Sonoma, Willamette Valley" },
