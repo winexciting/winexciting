@@ -351,6 +351,40 @@ export const REGIONI = [
     ],
   },
   {
+    slug: "marsala",
+    nome: "Marsala",
+    zona: "Sicilia",
+    paese: "italia",
+    img: "marsala",
+    coord: [37.8, 12.45],
+    vitigni: ["Grillo", "Catarratto", "Inzolia", "Nero d'Avola"],
+    denominazioni: ["Marsala DOC", "Sicilia DOC"],
+    intro: [
+      "Il vino delle saline: all'estremo ovest della Sicilia, tra bagli ottocenteschi e vasche di sale, nasce il Marsala, il vino che dal 1773 viaggia per il mondo.",
+      "La storia comincia nel 1773, quando il mercante inglese John Woodhouse approda nel porto di Marsala e scopre il vino perpetuo; dopo di lui arrivano Ingham e Whitaker e, nel 1833, Vincenzo Florio. Il Marsala nasce da uve bianche locali come Grillo, Catarratto, Inzolia e Damaschino, con la versione Rubino da uve rosse, e si affina per anni in botti di rovere. Il Grillo, incrocio tra Catarratto e Zibibbo, è oggi il vitigno simbolo della rinascita del territorio. Intorno alla città si trovano la laguna dello Stagnone, le saline con i mulini a vento e l'isola di Mozia.",
+    ],
+    tour: {
+      titolo: "Marsala: tra saline e bagli",
+      durata: "2 giorni",
+      descrizione:
+        "Dalle cantine storiche sul mare alle saline dello Stagnone, fino a Mozia e al baglio di Samperi: il Marsala nei luoghi in cui è nato.",
+      tappe: [
+        "Giorno 1 — Marsala: il centro storico, Porta Garibaldi e le cantine Florio sul mare",
+        "Giorno 1 — Cantine Pellegrino: le botti storiche e la terrazza sulle Egadi",
+        "Giorno 1 — Saline dello Stagnone: mulini a vento e tramonto sulle vasche",
+        "Giorno 2 — Mozia: l'isola fenicia di San Pantaleo, nella laguna dello Stagnone",
+        "Giorno 2 — Contrada Samperi: il baglio di Marco De Bartoli e il Vecchio Samperi",
+        "Giorno 2 — Cantine storiche Donnafugata: botti, degustazione e ultimo assaggio",
+      ],
+    },
+    cantine: [
+      { nome: "Cantine Florio", comune: "Marsala (TP)", visite: "Fondata nel 1833, cantina in un baglio ottocentesco sul mare, visite guidate con degustazione", sito: "cantineflorio.it" },
+      { nome: "Cantine Pellegrino", comune: "Marsala (TP)", visite: "Fondata nel 1880, botti storiche e terrazza sulle Egadi, visite e degustazioni", sito: "carlopellegrino.it" },
+      { nome: "Donnafugata", comune: "Marsala (TP)", visite: "Cantine storiche della famiglia Rallo in città, visite e degustazioni tutto l'anno", sito: "donnafugata.it" },
+      { nome: "Marco De Bartoli", comune: "Marsala (TP)", visite: "Baglio di Contrada Samperi, Vecchio Samperi e vino perpetuo, visite e degustazioni", sito: "marcodebartoli.com" },
+    ],
+  },
+  {
     slug: "etna",
     nome: "Etna",
     zona: "Sicilia",
@@ -387,7 +421,7 @@ export const REGIONI = [
 
 /* Paesi per l'indice mondiale: quelli senza "attivo" appaiono come "in arrivo" */
 export const PAESI = [
-  { slug: "italia", nome: "Italia", attivo: true, descr: "11 regioni online — si cresce" },
+  { slug: "italia", nome: "Italia", attivo: true, descr: "12 regioni online — si cresce" },
   { slug: "francia", nome: "Francia", attivo: false, descr: "Borgogna, Bordeaux, Champagne, Rodano, Loira, Alsazia" },
   { slug: "spagna", nome: "Spagna", attivo: false, descr: "Rioja, Ribera del Duero, Priorat, Jerez" },
   { slug: "usa", nome: "Stati Uniti", attivo: false, descr: "Napa Valley, Sonoma, Willamette Valley" },
