@@ -28,6 +28,7 @@ export const IMG = {
   prosecco: "/images/prosecco.jpg",
   altoadige: "/images/altoadige.jpg",
   irpinia: "/images/irpinia.jpg",
+  marsala: "/images/marsala.jpg",
 };
 
 /* Immagine con fallback elegante se il file non esiste ancora */
