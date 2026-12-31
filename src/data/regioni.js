@@ -277,6 +277,40 @@ export const REGIONI = [
     ],
   },
   {
+    slug: "irpinia",
+    nome: "Irpinia",
+    zona: "Campania",
+    paese: "italia",
+    img: "irpinia",
+    coord: [40.95, 14.9],
+    vitigni: ["Aglianico", "Fiano", "Greco", "Falanghina"],
+    denominazioni: ["Taurasi DOCG", "Fiano di Avellino DOCG", "Greco di Tufo DOCG", "Irpinia DOC"],
+    intro: [
+      "L'Irpinia dei tre DOCG: nell'entroterra campano, tra colline e borghi in pietra, nascono Taurasi, Fiano di Avellino e Greco di Tufo.",
+      "L'Irpinia corrisponde grosso modo alla provincia di Avellino ed è il cuore del vino campano: il Taurasi, da Aglianico, ha un disciplinare che richiede almeno 36 mesi di affinamento, di cui 12 in legno, mentre Fiano di Avellino e Greco di Tufo sono bianchi antichi, capaci di invecchiare. Accanto alle tre DOCG c'è l'Irpinia DOC, riconosciuta nel 2005, che comprende anche Falanghina e Coda di Volpe. Le cantine si trovano nei paesi collinari tra la valle del Sabato e quella del Calore, a pochi chilometri l'una dall'altra.",
+    ],
+    tour: {
+      titolo: "Irpinia: la terra dei tre DOCG",
+      durata: "2 giorni",
+      descrizione:
+        "Da Atripalda a Mirabella Eclano tra cantine storiche e tenute d'autore: Fiano, Greco e Aglianico nei luoghi in cui nascono.",
+      tappe: [
+        "Giorno 1 — Atripalda: le antiche cantine Mastroberardino e il museo d'impresa",
+        "Giorno 1 — Sorbo Serpico: Feudi di San Gregorio e Borgo San Gregorio",
+        "Giorno 1 — San Michele di Serino: la terrazza di Villa Raiano sulla valle del Sabato",
+        "Giorno 2 — Montefusco: il borgo e la cantina Terredora, al centro delle tre DOCG",
+        "Giorno 2 — Mirabella Eclano: la villa-cantina Quintodecimo tra i vigneti di Aglianico",
+      ],
+    },
+    cantine: [
+      { nome: "Mastroberardino", comune: "Atripalda (AV)", visite: "Famiglia storica dell'Irpinia, antiche cantine e museo d'impresa, visite su prenotazione", sito: "mastroberardino.com" },
+      { nome: "Feudi di San Gregorio", comune: "Sorbo Serpico (AV)", visite: "Cantina del 1986 con architettura contemporanea e Borgo San Gregorio, visite con degustazione", sito: "feudi.it" },
+      { nome: "Villa Raiano", comune: "San Michele di Serino (AV)", visite: "Cantina su una collina sopra la valle del Sabato, con terrazza panoramica e degustazioni", sito: "villaraiano.com" },
+      { nome: "Terredora", comune: "Montefusco (AV)", visite: "Cantina di famiglia a Montefusco, al centro delle tre DOCG irpine", sito: "terredora.com" },
+      { nome: "Quintodecimo", comune: "Mirabella Eclano (AV)", visite: "Villa-cantina di Luigi Moio circondata dai vigneti, visite su prenotazione", sito: "quintodecimo.it" },
+    ],
+  },
+  {
     slug: "salento",
     nome: "Salento",
     zona: "Puglia",
@@ -353,7 +387,7 @@ export const REGIONI = [
 
 /* Paesi per l'indice mondiale: quelli senza "attivo" appaiono come "in arrivo" */
 export const PAESI = [
-  { slug: "italia", nome: "Italia", attivo: true, descr: "10 regioni online — si cresce" },
+  { slug: "italia", nome: "Italia", attivo: true, descr: "11 regioni online — si cresce" },
   { slug: "francia", nome: "Francia", attivo: false, descr: "Borgogna, Bordeaux, Champagne, Rodano, Loira, Alsazia" },
   { slug: "spagna", nome: "Spagna", attivo: false, descr: "Rioja, Ribera del Duero, Priorat, Jerez" },
   { slug: "usa", nome: "Stati Uniti", attivo: false, descr: "Napa Valley, Sonoma, Willamette Valley" },
