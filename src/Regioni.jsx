@@ -1,218 +1,415 @@
+import React from "react";
+import { Link, useParams, Navigate } from "react-router-dom";
+import { C, GRAD, SmartImage, SectionTitle, PageHero } from "../ui.jsx";
+import { useI18n } from "../i18n.js";
+
 /* ============================================================
-   WINEXCITING — Dati delle regioni
-   Per aggiungere una regione: copiare un blocco e compilarlo.
-   Per le foto: aggiungere il file in /public/images e indicare
-   il nome (senza estensione) nel campo "img".
+   /regioni — Indice mondiale dei paesi
    ============================================================ */
+export function RegioniIndex() {
+  const { t, p: R, paesi: PAESI } = useI18n();
+  return (
+    <>
+      <PageHero
+        eyebrow={t("idx_eyebrow")}
+        title={t("idx_title")}
+        sub={t("idx_sub")}
+      />
+      <section style={{ padding: "clamp(50px, 7vw, 90px) clamp(20px, 5vw, 64px)" }}>
+        <div style={{ maxWidth: 1100, margin: "0 auto" }}>
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(auto-fit, minmax(min(280px, 100%), 1fr))",
+              gap: 24,
+            }}
+          >
+            {PAESI.map((p) =>
+              p.attivo ? (
+                <Link
+                  key={p.slug}
+                  to={`${R.regions}/${p.slug === "italia" ? R.italy.split("/").pop() : p.slug}`}
+                  className="tour-card"
+                  style={{ padding: 28 }}
+                >
+                  <div
+                    style={{
+                      fontSize: 11,
+                      letterSpacing: "0.18em",
+                      textTransform: "uppercase",
+                      color: C.verde,
+                      fontWeight: 700,
+                      marginBottom: 10,
+                    }}
+                  >
+                    {t("online")}
+                  </div>
+                  <h3
+                    style={{
+                      fontFamily: "'Fraunces', serif",
+                      fontWeight: 500,
+                      fontSize: 28,
+                      margin: "0 0 10px",
+                      color: C.carbone,
+                    }}
+                  >
+                    {p.nome}
+                  </h3>
+                  <p style={{ fontSize: 14, lineHeight: 1.6, fontWeight: 300, margin: "0 0 18px", color: C.ink }}>
+                    {p.descr}
+                  </p>
+                  <span
+                    style={{
+                      fontSize: 13,
+                      letterSpacing: "0.1em",
+                      textTransform: "uppercase",
+                      fontWeight: 700,
+                      background: GRAD,
+                      WebkitBackgroundClip: "text",
+                      WebkitTextFillColor: "transparent",
+                      marginTop: "auto",
+                    }}
+                  >
+                    {t("explore")}
+                  </span>
+                </Link>
+              ) : (
+                <div
+                  key={p.slug}
+                  style={{
+                    background: C.cremaScuro,
+                    borderRadius: 6,
+                    padding: 28,
+                    opacity: 0.75,
+                    display: "flex",
+                    flexDirection: "column",
+                  }}
+                >
+                  <div
+                    style={{
+                      fontSize: 11,
+                      letterSpacing: "0.18em",
+                      textTransform: "uppercase",
+                      color: C.grigio,
+                      fontWeight: 700,
+                      marginBottom: 10,
+                    }}
+                  >
+                    {t("soon")}
+                  </div>
+                  <h3
+                    style={{
+                      fontFamily: "'Fraunces', serif",
+                      fontWeight: 500,
+                      fontSize: 28,
+                      margin: "0 0 10px",
+                      color: C.carbone,
+                    }}
+                  >
+                    {p.nome}
+                  </h3>
+                  <p style={{ fontSize: 14, lineHeight: 1.6, fontWeight: 300, margin: 0, color: C.ink }}>
+                    {p.descr}
+                  </p>
+                </div>
+              )
+            )}
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
 
-export const REGIONI = [
-  {
-    slug: "langhe",
-    nome: "Langhe",
-    zona: "Piemonte",
-    paese: "italia",
-    img: "langhe",
-    coord: [44.62, 7.99],
-    vitigni: ["Nebbiolo", "Barbera", "Dolcetto", "Moscato"],
-    denominazioni: ["Barolo DOCG", "Barbaresco DOCG", "Langhe DOC", "Barbera d'Alba DOC"],
-    intro: [
-      "Colline patrimonio UNESCO, nebbie autunnali e il tartufo bianco d'Alba: le Langhe sono il cuore nobile del vino italiano. Qui il Nebbiolo dà vita a Barolo e Barbaresco, rossi capaci di attraversare i decenni, prodotti da una costellazione di piccoli cru che i langhetti chiamano 'sorì'.",
-      "È una terra di contadini diventati leggenda, dove ogni paese — La Morra, Serralunga, Castiglione Falletto, Neive — racconta una sfumatura diversa dello stesso vitigno. Da vivere lentamente, tra una cantina scavata nel tufo e una merenda sinoira al tramonto.",
-    ],
-    tour: {
-      titolo: "Langhe: Barolo e nocciole",
-      durata: "2 giorni",
-      descrizione:
-        "Tra La Morra e Serralunga d'Alba: tre cantine storiche, una verticale di Barolo e una merenda sinoira con vista sui vigneti patrimonio UNESCO.",
-      tappe: [
-        "Giorno 1 — La Morra: belvedere, pranzo in osteria e visita con degustazione in una cantina storica del Barolo",
-        "Giorno 1 — Barolo: il borgo, il castello e il Museo del Vino (WiMu)",
-        "Giorno 2 — Serralunga d'Alba e Castiglione Falletto: due cru a confronto, verticale guidata",
-        "Giorno 2 — Alba: passeggiata nel centro storico e merenda sinoira di congedo",
-      ],
-    },
-    cantine: [
-      { nome: "Marchesi di Barolo", comune: "Barolo (CN)", visite: "Visite e degustazioni su prenotazione", sito: "marchesibarolo.com" },
-      { nome: "Fontanafredda", comune: "Serralunga d'Alba (CN)", visite: "Tour del villaggio storico e degustazioni", sito: "fontanafredda.it" },
-      { nome: "Ceretto", comune: "Alba (CN)", visite: "Visite su prenotazione, architettura contemporanea tra i filari", sito: "ceretto.com" },
-      { nome: "Vietti", comune: "Castiglione Falletto (CN)", visite: "Degustazioni su appuntamento", sito: "vietti.com" },
-      { nome: "Pio Cesare", comune: "Alba (CN)", visite: "Cantina storica nel centro di Alba, su prenotazione", sito: "piocesare.it" },
-    ],
-  },
-  {
-    slug: "franciacorta",
-    nome: "Franciacorta",
-    zona: "Lombardia",
-    paese: "italia",
-    img: "franciacorta",
-    coord: [45.6, 10.02],
-    vitigni: ["Chardonnay", "Pinot Nero", "Pinot Bianco", "Erbamat"],
-    denominazioni: ["Franciacorta DOCG", "Curtefranca DOC", "Sebino IGT"],
-    intro: [
-      "A meno di un'ora da Milano, tra il lago d'Iseo e le colline moreniche, la Franciacorta è la patria del metodo classico italiano: rifermentazione in bottiglia, lunghi affinamenti sui lieviti e uno stile che non teme il confronto con la Champagne.",
-      "Il territorio è compatto e perfetto da esplorare in bicicletta: maison eleganti, vigneti curati come giardini e il lago sempre all'orizzonte. Ideale per un weekend di bollicine, anche per chi parte da zero.",
-    ],
-    tour: {
-      titolo: "Franciacorta in bicicletta",
-      durata: "1 giorno",
-      descrizione:
-        "Pedalata dolce tra Erbusco e il lago d'Iseo, con soste in due maison per capire il metodo classico italiano, calice alla mano.",
-      tappe: [
-        "Mattina — Erbusco: visita e degustazione in una grande maison, con focus sul metodo classico",
-        "Pranzo — Trattoria tra i vigneti con abbinamento Franciacorta",
-        "Pomeriggio — Pedalata verso le Torbiere del Sebino e sosta in una cantina biologica",
-        "Tramonto — Aperitivo sul lago d'Iseo",
-      ],
-    },
-    cantine: [
-      { nome: "Ca' del Bosco", comune: "Erbusco (BS)", visite: "Percorso tra arte e cantina, su prenotazione", sito: "cadelbosco.com" },
-      { nome: "Bellavista", comune: "Erbusco (BS)", visite: "Visite e degustazioni su prenotazione", sito: "bellavistawine.it" },
-      { nome: "Guido Berlucchi", comune: "Corte Franca (BS)", visite: "Le cantine storiche di palazzo Lana, su prenotazione", sito: "berlucchi.it" },
-      { nome: "Barone Pizzini", comune: "Provaglio d'Iseo (BS)", visite: "Pioniere del biologico in Franciacorta, visite guidate", sito: "baronepizzini.it" },
-      { nome: "Contadi Castaldi", comune: "Adro (BS)", visite: "Degustazioni nella ex fornace, su prenotazione", sito: "contadicastaldi.it" },
-    ],
-  },
-  {
-    slug: "valpolicella",
-    nome: "Valpolicella",
-    zona: "Veneto",
-    paese: "italia",
-    img: "valpolicella",
-    coord: [45.53, 10.9],
-    vitigni: ["Corvina", "Corvinone", "Rondinella", "Molinara"],
-    denominazioni: ["Amarone della Valpolicella DOCG", "Recioto DOCG", "Valpolicella Ripasso DOC", "Valpolicella DOC"],
-    intro: [
-      "Alle spalle di Verona, tra marogne (i muretti a secco) e ciliegi, la Valpolicella è la terra dell'appassimento: le uve riposano per mesi nei fruttai prima di diventare Amarone, uno dei rossi più celebri e potenti d'Italia.",
-      "Le tre valli — Fumane, Marano e Negrar — custodiscono ville venete, pievi romaniche e cantine che vanno dal garage artigianale alla grande maison. E Verona, con la sua Arena, è a un quarto d'ora.",
-    ],
-    tour: {
-      titolo: "Valpolicella: la via dell'Amarone",
-      durata: "2 giorni",
-      descrizione:
-        "Dai fruttai dove riposano le uve alle cantine storiche di Fumane e Negrar: un viaggio nell'appassimento, con Verona come gran finale.",
-      tappe: [
-        "Giorno 1 — Fumane e Marano: visita a un fruttaio e degustazione verticale di Amarone",
-        "Giorno 1 — Cena in agriturismo tra i vigneti con Ripasso e piatti veronesi",
-        "Giorno 2 — Negrar e San Giorgio di Valpolicella: pieve romanica e cantina artigianale",
-        "Giorno 2 — Verona: passeggiata nel centro storico e calice di congedo in enoteca",
-      ],
-    },
-    cantine: [
-      { nome: "Allegrini", comune: "Fumane (VR)", visite: "Visite a Villa della Torre e degustazioni", sito: "allegrini.it" },
-      { nome: "Masi", comune: "Sant'Ambrogio di Valpolicella (VR)", visite: "Wine experience e visite su prenotazione", sito: "masi.it" },
-      { nome: "Tommasi", comune: "Pedemonte (VR)", visite: "Visite alla cantina storica di famiglia", sito: "tommasi.com" },
-      { nome: "Bertani", comune: "Grezzana (VR)", visite: "Villa storica e cantine ottocentesche, su prenotazione", sito: "bertani.net" },
-      { nome: "Speri", comune: "Pedemonte (VR)", visite: "Storica famiglia della Valpolicella Classica, visite su prenotazione", sito: "speri.com" },
-    ],
-  },
-  {
-    slug: "chianti-classico",
-    nome: "Chianti Classico",
-    zona: "Toscana",
-    paese: "italia",
-    img: "chianti",
-    coord: [43.47, 11.32],
-    vitigni: ["Sangiovese", "Canaiolo", "Colorino"],
-    denominazioni: ["Chianti Classico DOCG", "Chianti Classico Riserva", "Gran Selezione"],
-    intro: [
-      "Tra Firenze e Siena, il Chianti Classico è l'immagine stessa della Toscana: colline a onde, cipressi, borghi in pietra e il Gallo Nero che dal Trecento marchia i vini di questo territorio.",
-      "Il Sangiovese qui trova la sua espressione più elegante, tra castelli medievali trasformati in cantine e pievi immerse nei boschi. Greve, Panzano, Radda, Gaiole e Castellina sono le tappe di un itinerario senza tempo.",
-    ],
-    tour: {
-      titolo: "Chianti Classico: la via del Gallo Nero",
-      durata: "2 giorni",
-      descrizione:
-        "Da Greve a Castellina tra pievi, castelli e cantine simbolo del Sangiovese, con degustazione verticale e cena in fattoria.",
-      tappe: [
-        "Giorno 1 — Greve in Chianti: la piazza, il mercato e una cantina storica",
-        "Giorno 1 — Panzano: degustazione al tramonto sulla 'conca d'oro'",
-        "Giorno 2 — Radda e Gaiole: castello-cantina e verticale di Gran Selezione",
-        "Giorno 2 — Castellina: passeggiata etrusca e cena in fattoria",
-      ],
-    },
-    cantine: [
-      { nome: "Barone Ricasoli — Castello di Brolio", comune: "Gaiole in Chianti (SI)", visite: "Castello, giardini e degustazioni", sito: "ricasoli.com" },
-      { nome: "Antinori nel Chianti Classico", comune: "San Casciano V.P. (FI)", visite: "Cantina d'autore, visite su prenotazione", sito: "antinori.it" },
-      { nome: "Castello di Ama", comune: "Gaiole in Chianti (SI)", visite: "Vino e arte contemporanea tra i vigneti", sito: "castellodiama.com" },
-      { nome: "Fontodi", comune: "Panzano in Chianti (FI)", visite: "Biologico nella conca d'oro, su appuntamento", sito: "fontodi.com" },
-      { nome: "Badia a Coltibuono", comune: "Gaiole in Chianti (SI)", visite: "Abbazia millenaria, visite e corsi di cucina", sito: "coltibuono.com" },
-    ],
-  },
-  {
-    slug: "bolgheri",
-    nome: "Bolgheri",
-    zona: "Toscana",
-    paese: "italia",
-    img: "bolgheri",
-    coord: [43.23, 10.64],
-    vitigni: ["Cabernet Sauvignon", "Merlot", "Cabernet Franc", "Vermentino"],
-    denominazioni: ["Bolgheri DOC", "Bolgheri Sassicaia DOC"],
-    intro: [
-      "Un viale di cipressi lungo cinque chilometri, il mare a un passo e i vigneti che hanno riscritto la storia del vino italiano: Bolgheri è la patria dei Supertuscan, nati negli anni Settanta dall'intuizione di piantare vitigni bordolesi sulla costa toscana.",
-      "Sassicaia, Ornellaia, Masseto: nomi che hanno portato l'Italia sulle mappe dei collezionisti di tutto il mondo. Ma Bolgheri è anche un borgo minuscolo e romantico, perfetto per un weekend tra vino e Maremma.",
-    ],
-    tour: {
-      titolo: "Bolgheri: i Supertuscan e il mare",
-      durata: "2 giorni",
-      descrizione:
-        "Il viale dei cipressi, le cantine che hanno fatto la storia dei Supertuscan e la costa degli Etruschi: eleganza bordolese in salsa toscana.",
-      tappe: [
-        "Giorno 1 — Il viale dei cipressi e il borgo di Bolgheri",
-        "Giorno 1 — Visita e degustazione in una cantina simbolo dei Supertuscan",
-        "Giorno 2 — Castagneto Carducci e una cantina di nuova generazione",
-        "Giorno 2 — Tramonto sulla costa degli Etruschi con Vermentino",
-      ],
-    },
-    cantine: [
-      { nome: "Tenuta San Guido", comune: "Bolgheri (LI)", visite: "La casa del Sassicaia, visite su prenotazione", sito: "tenutasanguido.com" },
-      { nome: "Ornellaia", comune: "Bolgheri (LI)", visite: "Visite e degustazioni su appuntamento", sito: "ornellaia.com" },
-      { nome: "Guado al Tasso — Antinori", comune: "Bolgheri (LI)", visite: "Tenuta nella piana bolgherese, su prenotazione", sito: "antinori.it" },
-      { nome: "Le Macchiole", comune: "Bolgheri (LI)", visite: "Cantina familiare di culto, su appuntamento", sito: "lemacchiole.it" },
-      { nome: "Grattamacco", comune: "Castagneto Carducci (LI)", visite: "Storica collina tra bosco e mare, su prenotazione", sito: "collemassari.it" },
-    ],
-  },
-  {
-    slug: "etna",
-    nome: "Etna",
-    zona: "Sicilia",
-    paese: "italia",
-    img: "etna",
-    coord: [37.77, 15.05],
-    vitigni: ["Nerello Mascalese", "Nerello Cappuccio", "Carricante"],
-    denominazioni: ["Etna DOC (Rosso, Bianco, Rosato)"],
-    intro: [
-      "Vigneti fino a mille metri di quota, terrazze di pietra lavica e alberelli centenari sopravvissuti alla fillossera: sull'Etna si fa viticoltura eroica sul vulcano attivo più alto d'Europa.",
-      "I Nerello danno rossi di eleganza quasi borgognona, il Carricante bianchi verticali e salini. Le contrade — Passopisciaro, Solicchiata, Milo — sono i 'cru' di una delle zone più entusiasmanti del vino mondiale, tra colate laviche e paesi barocchi.",
-    ],
-    tour: {
-      titolo: "Etna: vini di fuoco",
-      durata: "3 giorni",
-      descrizione:
-        "I vigneti più alti d'Europa, alberelli centenari su terrazze di pietra lavica e i Nerello che stanno conquistando il mondo.",
-      tappe: [
-        "Giorno 1 — Versante nord: le contrade di Castiglione di Sicilia e una verticale di Etna Rosso",
-        "Giorno 2 — Randazzo e Passopisciaro: alberelli centenari e pranzo in vigna",
-        "Giorno 2 — Milo: il regno del Carricante, degustazione di Etna Bianco Superiore",
-        "Giorno 3 — Salita ai crateri sommitali (con guida) e calice di congedo a Taormina",
-      ],
-    },
-    cantine: [
-      { nome: "Benanti", comune: "Viagrande (CT)", visite: "Storica famiglia dell'Etna, visite e degustazioni", sito: "benanti.it" },
-      { nome: "Tenuta delle Terre Nere", comune: "Randazzo (CT)", visite: "Contrade del versante nord, su prenotazione", sito: "tenutaterrenere.com" },
-      { nome: "Passopisciaro — Vini Franchetti", comune: "Castiglione di Sicilia (CT)", visite: "Le contrade in purezza, su appuntamento", sito: "vinifranchetti.com" },
-      { nome: "Pietradolce", comune: "Castiglione di Sicilia (CT)", visite: "Cantina contemporanea tra gli alberelli, su prenotazione", sito: "pietradolce.it" },
-      { nome: "Barone di Villagrande", comune: "Milo (CT)", visite: "La più antica dell'Etna, visite e wine resort", sito: "villagrande.it" },
-    ],
-  },
-];
+/* ============================================================
+   /regioni/italia — Le regioni italiane
+   ============================================================ */
+export function PaeseItalia() {
+  const { t, p, regioni: REGIONI } = useI18n();
+  return (
+    <>
+      <PageHero
+        eyebrow={t("it_eyebrow")}
+        title={t("it_title")}
+        sub={t("it_sub")}
+        img="langhe"
+      />
+      <section style={{ padding: "clamp(50px, 7vw, 90px) clamp(20px, 5vw, 64px)" }}>
+        <div style={{ maxWidth: 1100, margin: "0 auto" }}>
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(auto-fit, minmax(min(260px, 100%), 1fr))",
+              gap: 24,
+            }}
+          >
+            {REGIONI.map((r) => (
+              <Link key={r.slug} to={`${p.italy}/${r.slug}`} className="region-card" style={{ height: 360 }}>
+                <div style={{ position: "absolute", inset: 0 }} className="region-img">
+                  <SmartImage img={r.img} alt={r.nome} />
+                </div>
+                <div
+                  style={{
+                    position: "absolute",
+                    inset: 0,
+                    background: "linear-gradient(180deg, rgba(29,33,28,0) 30%, rgba(29,33,28,0.92) 100%)",
+                  }}
+                />
+                <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, padding: 22, color: C.crema }}>
+                  <h3 style={{ fontFamily: "'Fraunces', serif", fontWeight: 500, fontSize: 26, margin: "0 0 2px" }}>
+                    {r.nome}
+                  </h3>
+                  <div
+                    style={{
+                      fontSize: 11,
+                      letterSpacing: "0.2em",
+                      textTransform: "uppercase",
+                      color: C.lime,
+                      fontWeight: 700,
+                      marginBottom: 10,
+                    }}
+                  >
+                    {r.zona}
+                  </div>
+                  <div style={{ fontSize: 13, fontWeight: 500, lineHeight: 1.4, minHeight: 36, marginBottom: 6, opacity: 0.95 }}>
+                    {r.vitigni.slice(0, 3).join(" · ")}
+                  </div>
+                  <div style={{ fontSize: 12, fontWeight: 300, opacity: 0.8 }}>
+                    {r.cantine.length} {t("wineries")} · {r.tour.durata}
+                  </div>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
 
-/* Paesi per l'indice mondiale: quelli senza "attivo" appaiono come "in arrivo" */
-export const PAESI = [
-  { slug: "italia", nome: "Italia", attivo: true, descr: "6 regioni online — si cresce" },
-  { slug: "francia", nome: "Francia", attivo: false, descr: "Borgogna, Bordeaux, Champagne, Rodano, Loira, Alsazia" },
-  { slug: "spagna", nome: "Spagna", attivo: false, descr: "Rioja, Ribera del Duero, Priorat, Jerez" },
-  { slug: "usa", nome: "Stati Uniti", attivo: false, descr: "Napa Valley, Sonoma, Willamette Valley" },
-  { slug: "argentina", nome: "Argentina", attivo: false, descr: "Mendoza, Salta" },
-  { slug: "cile", nome: "Cile", attivo: false, descr: "Maipo, Colchagua, Casablanca" },
-  { slug: "australia", nome: "Australia", attivo: false, descr: "Barossa Valley, Yarra Valley, Margaret River" },
-];
+/* ============================================================
+   /regioni/italia/:slug — Dettaglio regione
+   ============================================================ */
+export function RegioneDetail() {
+  const { t, p, regioni: REGIONI } = useI18n();
+  const { slug } = useParams();
+  const r = REGIONI.find((x) => x.slug === slug);
+  if (!r) return <Navigate to={p.italy} replace />;
+
+  return (
+    <>
+      <PageHero eyebrow={`${t("it_eyebrow")} · ${r.zona}`} title={r.nome} sub={r.intro[0]} img={r.img} />
+
+      {/* Vitigni e denominazioni */}
+      <section style={{ padding: "clamp(50px, 7vw, 80px) clamp(20px, 5vw, 64px)" }}>
+        <div style={{ maxWidth: 900, margin: "0 auto" }}>
+          {r.intro.slice(1).map((p, i) => (
+            <p key={i} style={{ fontSize: 17, lineHeight: 1.75, fontWeight: 300, margin: "0 0 24px", color: C.ink }}>
+              {p}
+            </p>
+          ))}
+          <div style={{ marginTop: 32 }}>
+            <div
+              style={{
+                fontSize: 12,
+                letterSpacing: "0.24em",
+                textTransform: "uppercase",
+                fontWeight: 600,
+                color: C.verde,
+                marginBottom: 14,
+              }}
+            >
+              {t("grapes")}
+            </div>
+            <div>
+              {r.vitigni.map((v) => (
+                <span key={v} className="chip">{v}</span>
+              ))}
+            </div>
+          </div>
+          <div style={{ marginTop: 28 }}>
+            <div
+              style={{
+                fontSize: 12,
+                letterSpacing: "0.24em",
+                textTransform: "uppercase",
+                fontWeight: 600,
+                color: C.verde,
+                marginBottom: 14,
+              }}
+            >
+              {t("appellations")}
+            </div>
+            <div>
+              {r.denominazioni.map((d) => (
+                <span key={d} className="chip">{d}</span>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Tour consigliato */}
+      <section style={{ background: C.carbone, padding: "clamp(50px, 7vw, 90px) clamp(20px, 5vw, 64px)" }}>
+        <div style={{ maxWidth: 900, margin: "0 auto" }}>
+          <SectionTitle eyebrow={`${t("tour_rec")} · ${r.tour.durata}`} title={r.tour.titolo} light />
+          <p style={{ fontSize: 16, lineHeight: 1.7, fontWeight: 300, color: C.crema, opacity: 0.9, margin: "0 0 32px" }}>
+            {r.tour.descrizione}
+          </p>
+          <ol style={{ margin: 0, padding: 0, listStyle: "none" }}>
+            {r.tour.tappe.map((t, i) => (
+              <li
+                key={i}
+                style={{
+                  display: "flex",
+                  gap: 18,
+                  alignItems: "baseline",
+                  padding: "16px 0",
+                  borderBottom: i < r.tour.tappe.length - 1 ? "1px solid rgba(242,241,234,0.12)" : "none",
+                }}
+              >
+                <span
+                  style={{
+                    fontFamily: "'Fraunces', serif",
+                    fontSize: 22,
+                    background: GRAD,
+                    WebkitBackgroundClip: "text",
+                    WebkitTextFillColor: "transparent",
+                    minWidth: 32,
+                  }}
+                >
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <span style={{ fontSize: 15, lineHeight: 1.6, fontWeight: 300, color: C.crema, opacity: 0.92 }}>
+                  {t}
+                </span>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* Cantine */}
+      <section style={{ padding: "clamp(50px, 7vw, 90px) clamp(20px, 5vw, 64px)", background: C.cremaScuro }}>
+        <div style={{ maxWidth: 900, margin: "0 auto" }}>
+          <SectionTitle eyebrow={t("to_visit")} title={`${t("wineries_of")} — ${r.nome}`} />
+          <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+            {r.cantine.map((c) => (
+              <div key={c.nome} className="cantina-row">
+                <div style={{ flex: "1 1 260px" }}>
+                  <div style={{ fontFamily: "'Fraunces', serif", fontSize: 19, fontWeight: 500, color: C.carbone }}>
+                    {c.nome}
+                  </div>
+                  <div style={{ fontSize: 13, color: C.grigio, fontWeight: 600, margin: "3px 0 6px" }}>
+                    {c.comune}
+                  </div>
+                  <div style={{ fontSize: 14, fontWeight: 300, color: C.ink }}>{c.visite}</div>
+                </div>
+                <a
+                  href={`https://${c.sito}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  style={{
+                    fontSize: 12,
+                    letterSpacing: "0.1em",
+                    textTransform: "uppercase",
+                    fontWeight: 700,
+                    color: C.verde,
+                    whiteSpace: "nowrap",
+                  }}
+                >
+                  {t("website")}
+                </a>
+              </div>
+            ))}
+          </div>
+          <div style={{ marginTop: 40, textAlign: "center" }}>
+            <Link to={p.italy} className="btn-ghost dark">{t("back_italy")}</Link>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
+
+/* ============================================================
+   /tour — Indice dei tour
+   ============================================================ */
+export function TourIndex() {
+  const { t, p, regioni: REGIONI } = useI18n();
+  return (
+    <>
+      <PageHero
+        eyebrow={t("tour_eyebrow")}
+        title={t("tour_title")}
+        sub={t("tour_sub")}
+        img="chianti"
+      />
+      <section style={{ padding: "clamp(50px, 7vw, 90px) clamp(20px, 5vw, 64px)" }}>
+        <div style={{ maxWidth: 1100, margin: "0 auto" }}>
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(auto-fit, minmax(min(340px, 100%), 1fr))",
+              gap: 28,
+            }}
+          >
+            {REGIONI.map((r) => (
+              <Link key={r.slug} to={`${p.italy}/${r.slug}`} style={{ display: "block" }}>
+                <article className="tour-card">
+                  <div style={{ height: 200, overflow: "hidden" }}>
+                    <div className="tour-img" style={{ width: "100%", height: "100%" }}>
+                      <SmartImage img={r.img} alt={r.tour.titolo} />
+                    </div>
+                  </div>
+                  <div className="tour-body">
+                    <div
+                      style={{
+                        fontSize: 11,
+                        letterSpacing: "0.18em",
+                        textTransform: "uppercase",
+                        color: C.verde,
+                        marginBottom: 10,
+                        fontWeight: 700,
+                      }}
+                    >
+                      {r.zona} · {r.tour.durata}
+                    </div>
+                    <h3
+                      style={{
+                        fontFamily: "'Fraunces', serif",
+                        fontWeight: 500,
+                        fontSize: 23,
+                        margin: "0 0 12px",
+                        color: C.carbone,
+                      }}
+                    >
+                      {r.tour.titolo}
+                    </h3>
+                    <p style={{ fontSize: 15, lineHeight: 1.6, fontWeight: 300, margin: "0 0 20px", color: C.ink }}>
+                      {r.tour.descrizione}
+                    </p>
+                    <span
+                      style={{
+                        fontSize: 13,
+                        letterSpacing: "0.1em",
+                        textTransform: "uppercase",
+                        fontWeight: 700,
+                        background: GRAD,
+                        WebkitBackgroundClip: "text",
+                        WebkitTextFillColor: "transparent",
+                        marginTop: "auto",
+                      }}
+                    >
+                      {t("go_region")}
+                    </span>
+                  </div>
+                </article>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
