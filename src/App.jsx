@@ -44,26 +44,54 @@ function SeoManager() {
   return null;
 }
 
+function FlagIT() {
+  return (
+    <svg viewBox="0 0 3 2" width="22" height="15" aria-hidden="true" style={{ display: "block", borderRadius: 2 }}>
+      <rect width="1" height="2" x="0" fill="#009246" />
+      <rect width="1" height="2" x="1" fill="#fff" />
+      <rect width="1" height="2" x="2" fill="#CE2B37" />
+    </svg>
+  );
+}
+
+function FlagGB() {
+  return (
+    <svg viewBox="0 0 60 30" width="22" height="15" aria-hidden="true" style={{ display: "block", borderRadius: 2 }}>
+      <clipPath id="gb-s"><path d="M0,0 v30 h60 v-30 z" /></clipPath>
+      <clipPath id="gb-t"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z" /></clipPath>
+      <g clipPath="url(#gb-s)">
+        <path d="M0,0 v30 h60 v-30 z" fill="#012169" />
+        <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" strokeWidth="6" />
+        <path d="M0,0 L60,30 M60,0 L0,30" clipPath="url(#gb-t)" stroke="#C8102E" strokeWidth="4" />
+        <path d="M30,0 v30 M0,15 h60" stroke="#fff" strokeWidth="10" />
+        <path d="M30,0 v30 M0,15 h60" stroke="#C8102E" strokeWidth="6" />
+      </g>
+    </svg>
+  );
+}
+
 function LangSwitch() {
   const { pathname } = useLocation();
   const lang = detectLang(pathname);
-  const item = (code, label) => (
+  const item = (code, label, Flag) => (
     <Link
       key={code}
       to={switchPath(pathname, code)}
       className={`nav-link${lang === code ? " active" : ""}`}
       aria-label={code === "it" ? "Italiano" : "English"}
       hrefLang={code}
-      style={{ fontWeight: lang === code ? 700 : 400 }}
+      style={{ display: "inline-flex", alignItems: "center", gap: 7, fontWeight: lang === code ? 700 : 400 }}
     >
+      <span style={{ opacity: lang === code ? 1 : 0.6, display: "inline-flex" }}>
+        <Flag />
+      </span>
       {label}
     </Link>
   );
   return (
-    <span style={{ display: "inline-flex", gap: 10, alignItems: "center" }}>
-      {item("it", "IT")}
-      <span style={{ color: C.grigio, opacity: 0.6 }}>|</span>
-      {item("en", "EN")}
+    <span style={{ display: "inline-flex", gap: 16, alignItems: "center" }}>
+      {item("it", "IT", FlagIT)}
+      {item("en", "EN", FlagGB)}
     </span>
   );
 }
