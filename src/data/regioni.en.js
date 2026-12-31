@@ -190,6 +190,33 @@ export const REGIONI_EN = {
       "Restored 19th-century masseria, project on native grape varieties",
     ],
   },
+  "alto-adige": {
+    intro: [
+      "Vineyards in the Alps: from the hills of Bolzano to the terraces of the Valle Isarco, Alto Adige is one of the most varied wine territories in Italy.",
+      "Alto Adige DOC is divided into subzones — Colli di Bolzano, Meranese, Santa Maddalena, Terlano, Valle Isarco and Valle Venosta — and tells the story of three native grapes: Schiava, Lagrein and Gewürztraminer, which takes its name from Termeno (Tramin in German). Alongside them come Pinot Bianco, Sauvignon and Riesling, for fresh, long-lived whites. The Strada del Vino dell'Alto Adige, founded in 1964 and one of the oldest wine roads in Italy, runs south from Bolzano through Caldaro, Termeno and Magrè; further north, in the Valle Isarco, the Abbey of Novacella has been making wine since 1142.",
+    ],
+    tour: {
+      titolo: "Alto Adige: the Strada del Vino",
+      durata: "3 days",
+      descrizione:
+        "From Terlano to Magrè along the Strada del Vino, with a final climb into the Valle Isarco: long-lived whites, Lagrein, Gewürztraminer and a monastic winery founded in 1142.",
+      tappe: [
+        "Day 1 — Terlano: the cooperative winery and its ageworthy whites",
+        "Day 1 — Bolzano: the old town and a glass of Lagrein",
+        "Day 2 — Caldaro: the lake, the Museo del Vino and the biodynamic estate of Manincor",
+        "Day 2 — Termeno: the village of Gewürztraminer and its cooperative winery",
+        "Day 2 — Magrè: Alois Lageder's Löwengang estate, at the southern end of the Strada del Vino",
+        "Day 3 — Valle Isarco: the Abbey of Novacella, its vineyards and the mountain whites",
+      ],
+    },
+    visite: [
+      "Cooperative founded in 1893, known for long-lived whites, guided visits on request",
+      "Biodynamic estate with the winery built beneath the vineyards, visits by reservation",
+      "Cooperative founded in 1898 in the village of Gewürztraminer, wine shop and guided tours",
+      "Löwengang estate between art and biodynamics, visits on request",
+      "Monastic winery active since 1142, vineyard visits with tasting by reservation",
+    ],
+  },
   prosecco: {
     intro: [
       "The UNESCO hills: between Conegliano and Valdobbiadene the vineyards climb impossibly steep slopes, and Prosecco Superiore becomes a landscape to travel through.",
@@ -247,7 +274,7 @@ export const REGIONI_EN = {
 
 /* Paesi per l'indice mondiale (nome e descrizione in inglese) */
 export const PAESI_EN = {
-  italia: { nome: "Italy", descr: "9 regions online — and growing" },
+  italia: { nome: "Italy", descr: "10 regions online — and growing" },
   francia: { nome: "France", descr: "Burgundy, Bordeaux, Champagne, Rhône, Loire, Alsace" },
   spagna: { nome: "Spain", descr: "Rioja, Ribera del Duero, Priorat, Jerez" },
   usa: { nome: "United States", descr: "Napa Valley, Sonoma, Willamette Valley" },
