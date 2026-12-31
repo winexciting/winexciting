@@ -209,6 +209,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/alto-adige"/>
   </url>
   <url>
+    <loc>https://winexciting.com/regioni/italia/irpinia</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/irpinia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/irpinia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/irpinia"/>
+  </url>
+  <url>
+    <loc>https://winexciting.com/en/regions/italy/irpinia</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="it" href="https://winexciting.com/regioni/italia/irpinia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://winexciting.com/en/regions/italy/irpinia"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://winexciting.com/regioni/italia/irpinia"/>
+  </url>
+  <url>
     <loc>https://winexciting.com/tour</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
