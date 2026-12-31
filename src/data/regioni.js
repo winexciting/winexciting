@@ -204,7 +204,7 @@ export const REGIONI = [
       { nome: "Barone di Villagrande", comune: "Milo (CT)", visite: "La più antica dell'Etna, visite e wine resort", sito: "villagrande.it" },
     ],
   },
-     {
+  {
     slug: "salento",
     nome: "Salento",
     zona: "Puglia",
@@ -244,11 +244,46 @@ export const REGIONI = [
       { nome: "Masseria Li Veli", comune: "Cellino San Marco (BR)", visite: "Masseria ottocentesca restaurata, progetto sui vitigni autoctoni", sito: "liveli.it" },
     ],
   },
+  {
+    slug: "montalcino",
+    nome: "Montalcino",
+    zona: "Toscana",
+    paese: "italia",
+    img: "montalcino",
+    coord: [43.06, 11.49],
+    vitigni: ["Sangiovese Grosso", "Moscadello"],
+    denominazioni: ["Brunello di Montalcino DOCG", "Rosso di Montalcino DOC", "Sant'Antimo DOC", "Moscadello di Montalcino DOC"],
+    intro: [
+      "Sopra la Val d'Orcia: il borgo del Brunello, con la Rocca del Trecento e i vigneti di Sangiovese che arrivano fino all'orizzonte.",
+      "Il Brunello nasce a metà Ottocento dagli studi di Clemente Santi e del nipote Ferruccio Biondi Santi sul Sangiovese Grosso, e nel 1980 è tra i primi vini italiani a ottenere la DOCG. Si fa solo con uve Sangiovese e arriva in vendita almeno cinque anni dopo la vendemmia; il Rosso di Montalcino, dallo stesso vitigno, è la versione da bere prima. Tutto intorno, la Val d'Orcia: l'Abbazia romanica di Sant'Antimo, i borghi di Sant'Angelo in Colle e Castelnuovo dell'Abate, i cipressi sulle colline.",
+    ],
+    tour: {
+      titolo: "Montalcino: Brunello e Val d'Orcia",
+      durata: "2 giorni",
+      descrizione:
+        "Dal borgo alla culla del Brunello, dalle colline di Sant'Angelo in Colle all'abbazia di Sant'Antimo: due giorni tra cantine storiche, panorami e tavole toscane.",
+      tappe: [
+        "Giorno 1 — Montalcino: la Rocca, i vicoli e un'enoteca per confrontare Rosso e Brunello",
+        "Giorno 1 — Tenuta Greppo: visita alla cantina storica dove è nato il Brunello (su prenotazione)",
+        "Giorno 2 — Sant'Angelo in Colle: la tenuta rinascimentale di Argiano e pranzo in trattoria nel borgo",
+        "Giorno 2 — Castelnuovo dell'Abate: l'Abbazia di Sant'Antimo, capolavoro del romanico, e la cantina Mastrojanni",
+        "Giorno 2 — Podere Le Ripi: visita privata e degustazione di vini biodinamici (su prenotazione)",
+      ],
+    },
+    cantine: [
+      { nome: "Biondi Santi — Tenuta Greppo", comune: "Montalcino (SI)", visite: "La cantina storica dove è nato il Brunello, visite su prenotazione", sito: "biondisanti.it" },
+      { nome: "Mastrojanni", comune: "Castelnuovo dell'Abate (SI)", visite: "Cantina vicino all'Abbazia di Sant'Antimo, con wine resort e ristorante", sito: "mastrojanni.com" },
+      { nome: "Podere Le Ripi", comune: "Montalcino (SI)", visite: "Cantina biodinamica, visite private e degustazioni su prenotazione", sito: "podereleripi.com" },
+      { nome: "Argiano", comune: "Sant'Angelo in Colle (SI)", visite: "Tenuta rinascimentale con villa e cantine, visite su prenotazione", sito: "argiano.net" },
+      { nome: "Casanova di Neri", comune: "Montalcino (SI)", visite: "Brunello di singola vigna a Podere Fiesole, degustazioni su prenotazione", sito: "casanovadineri.wine" },
+      { nome: "Castiglion del Bosco", comune: "Montalcino (SI)", visite: "Wine Experience tra il vigneto Capanna e la cantina", sito: "castigliondelbosco.com" },
+    ],
+  },
 ];
 
 /* Paesi per l'indice mondiale: quelli senza "attivo" appaiono come "in arrivo" */
 export const PAESI = [
-  { slug: "italia", nome: "Italia", attivo: true, descr: "7 regioni online — si cresce" },
+  { slug: "italia", nome: "Italia", attivo: true, descr: "8 regioni online — si cresce" },
   { slug: "francia", nome: "Francia", attivo: false, descr: "Borgogna, Bordeaux, Champagne, Rodano, Loira, Alsazia" },
   { slug: "spagna", nome: "Spagna", attivo: false, descr: "Rioja, Ribera del Duero, Priorat, Jerez" },
   { slug: "usa", nome: "Stati Uniti", attivo: false, descr: "Napa Valley, Sonoma, Willamette Valley" },
